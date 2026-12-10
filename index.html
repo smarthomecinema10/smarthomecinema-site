@@ -533,7 +533,7 @@ function card(p) {
 
 function renderGrid() {
   let list = DATA.products.filter(p =>
-    (S.faixa === "Todos" || p.faixa === S.faixa) &&
+    (S.q || S.faixa === "Todos" || p.faixa === S.faixa) && // a busca procura em todas as faixas
     (!S.f.has("selado") || p.selado) && (!S.f.has("dlp") || p.panel === "DLP") &&
     (!S.f.has("gtv") || p.gtv) && (!S.f.has("cupom") || (p.codes && p.codes.length)) && (!S.f.has("disp") || (!p.sold && !p.semOferta)) &&
     (!S.q || (p.model + " " + p.tag + " " + p.brand).toLowerCase().includes(S.q)));
@@ -546,7 +546,7 @@ function renderGrid() {
 }
 
 function renderTabs() {
-  const faixas = ["Todos", ...DATA.faixas];
+  const faixas = [...DATA.faixas, "Todos"]; // "Todos" no fim: a lista abre na primeira faixa (até R$ 1.000)
   $("#tabs").innerHTML = faixas.map(f => `<button class="tab" aria-pressed="${f === S.faixa}" data-faixa="${esc(f)}">${esc(f)}</button>`).join("");
 }
 
@@ -707,6 +707,7 @@ function boot(d, ml, revTxt, specTxt, ali, catTxt) {
   $("#ca").innerHTML = opts; $("#cb").innerHTML = opts;
   const ix = n => Math.max(0, d.cmp.findIndex(p => p.model.toLowerCase().includes(n)));
   $("#ca").value = ix("q13w"); $("#cb").value = ix("d10s");
+  if (S.faixa === "Todos" && d.faixas.length) S.faixa = d.faixas[0];
   renderStatic(d); renderCoupons(d); renderTabs(); renderGrid(); renderCompare(); renderRank(); renderAcc(); renderML(ml);
 
   $("#rtabs").addEventListener("click", e => { const b = e.target.closest(".tab"); if (!b) return; RK_FAIXA = b.dataset.faixa; renderRank(); });
