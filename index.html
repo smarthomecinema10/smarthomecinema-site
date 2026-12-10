@@ -618,7 +618,7 @@ function renderRank() {
   if (!faixas.includes(RK_FAIXA)) RK_FAIXA = faixas[0];
   $("#rtabs").innerHTML = faixas.map(f => `<button class="tab" aria-pressed="${f === RK_FAIXA}" data-faixa="${esc(f)}">${esc(f)}</button>`).join("");
   const seen = new Set();
-  const top = DATA.products.filter(p => (RK_FAIXA === GERAL || p.faixa === RK_FAIXA) && p.ansi && p.unit === "ANSI").sort((a, b) => b.ansi - a.ansi).filter(p => !seen.has(p.model) && seen.add(p.model)).slice(0, 6);
+  const top = DATA.products.filter(p => (RK_FAIXA === GERAL || p.faixa === RK_FAIXA) && p.ansi && p.unit === "ANSI").sort((a, b) => b.ansi - a.ansi).filter(p => !seen.has(p.model) && seen.add(p.model)).slice(0, 10);
   const max = top[0] ? top[0].ansi : 1;
   $("#rank").innerHTML = top.map((p, i) => `<div class="rk"><span class="n">${i + 1}</span><span class="nm">${esc(p.model)}<b>${p.ansi.toLocaleString("pt-BR")} ANSI</b></span><span class="tr"><i style="width:${p.ansi / max * 100}%"></i></span></div>`).join("");
 }
