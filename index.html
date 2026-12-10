@@ -747,5 +747,6 @@ fetch("planilha.csv").then(r => { if (!r.ok) throw new Error(r.status); return r
   .catch(err => { $("#grid").innerHTML = `<div class="empty">Não consegui ler a planilha (${esc(err.message)}).</div>`; });
 }
 </script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "64be9eb001884b66a9df0b9e8a2010e9"}'></script>
 </body>
 </html>
