@@ -169,6 +169,7 @@ nav a:hover{color:var(--ink);background:var(--card)}
 .bar.l{flex-direction:row-reverse}
 .bar i{display:block;height:12px;border-radius:6px;background:#4a3a2c}
 .bar.win i{background:var(--gold)}
+.bar.txt b{font-weight:600;color:var(--mut)}.bar.txt.win b{color:var(--gold2);font-weight:800}
 .bar b{white-space:nowrap;font-size:15px}
 .rank{display:grid;gap:10px}
 .rtabs{flex-wrap:wrap;overflow:visible}.rtabs .tab{min-height:36px;padding:0 12px;font-size:13px}
@@ -301,7 +302,7 @@ footer p{color:var(--mut);font-size:14px;margin:6px 0}
 <section class="band" id="comparar">
   <div class="wrap">
     <h2>Compare dois modelos</h2>
-    <p class="lead">Brilho e input lag dos meus reviews, preço da planilha. A barra dourada marca quem vence em cada item.</p>
+    <p class="lead">Brilho, input lag e throw ratio dos meus reviews, preço da planilha e tipo de painel. O dourado marca quem vence em cada item: no throw ratio, o menor número dá imagem maior a menos distância; no painel, DLP vence LCD selado, que vence LCD.</p>
     <div class="cmpwrap">
       <div class="panel">
         <div class="pick"><select id="ca" aria-label="Primeiro projetor"></select><span class="vs">VS</span><select id="cb" aria-label="Segundo projetor"></select></div>
@@ -550,15 +551,27 @@ function renderTabs() {
   $("#tabs").innerHTML = faixas.map(f => `<button class="tab" aria-pressed="${f === S.faixa}" data-faixa="${esc(f)}">${esc(f)}</button>`).join("");
 }
 
+// tipo de painel no comparador: DLP ganha do LCD selado, que ganha do LCD (3LCD empata com o DLP)
+const painel = p => p.panel === "DLP" || p.panel === "3LCD" ? p.panel : p.panel === "LCD" ? (p.selado ? "LCD Selado" : "LCD") : null;
+const PAINEL_NOTA = { "DLP": 3, "3LCD": 3, "LCD Selado": 2, "LCD": 1 };
+const trNum = p => p.tr ? parseFloat(p.tr.replace(",", ".")) : null;
+
 function renderCompare() {
   const list = DATA.cmp, a = list[$("#ca").value], b = list[$("#cb").value];
-  const rows = [["Brilho", "ansi", v => v.toLocaleString("pt-BR") + " ANSI", 1], ["Input lag", "lag", v => v + " ms", -1], ["Preço", "price", v => brl(v), -1]];
+  // [rótulo, valor do modelo, texto, direção (1 = maior ganha, -1 = menor ganha), barra?]
+  const rows = [
+    ["Brilho", p => p.ansi, v => v.toLocaleString("pt-BR") + " ANSI", 1, 1],
+    ["Input lag", p => p.lag, v => v + " ms", -1, 1],
+    ["Preço", p => p.price, v => brl(v), -1, 1],
+    ["Throw ratio", trNum, (v, p) => p.tr, -1, 0],
+    ["Painel", p => PAINEL_NOTA[painel(p)], (v, p) => painel(p), 1, 0],
+  ];
   $("#cmp").innerHTML = `<div class="crow"><b>${esc(a.model)}</b><span class="lbl"></span><b style="text-align:right">${esc(b.model)}</b></div>` +
-    rows.map(([l, k, f, dir]) => {
-      const va = a[k], vb = b[k], max = Math.max(va || 0, vb || 0) || 1;
+    rows.map(([l, get, f, dir, comBarra]) => {
+      const va = get(a) ?? null, vb = get(b) ?? null, max = Math.max(va || 0, vb || 0) || 1;
       const win = (va != null && vb != null && va !== vb) ? ((va - vb) * dir > 0 ? "a" : "b") : "";
-      const bar = (v, side, w) => `<div class="bar ${side}${win === w ? " win" : ""}">${v != null ? `<i style="width:${Math.max(6, v / max * 100) * .7}%"></i><b>${esc(f(v))}</b>` : "<b>—</b>"}</div>`;
-      return `<div class="crow">${bar(va, "l", "a")}<span class="lbl">${l}</span>${bar(vb, "", "b")}</div>`;
+      const bar = (v, p, side, w) => `<div class="bar ${side}${comBarra ? "" : " txt"}${win === w ? " win" : ""}">${v != null ? `${comBarra ? `<i style="width:${Math.max(6, v / max * 100) * .7}%"></i>` : ""}<b>${esc(f(v, p))}</b>` : "<b>—</b>"}</div>`;
+      return `<div class="crow">${bar(va, a, "l", "a")}<span class="lbl">${l}</span>${bar(vb, b, "", "b")}</div>`;
     }).join("") +
     `<div class="crow"><a class="btn ghost" ${a.rev ? `href="https://youtu.be/${esc(a.rev)}" target="_blank" rel="noopener"` : 'aria-disabled="true"'}>Review</a><span class="lbl"></span><a class="btn ghost" ${b.rev ? `href="https://youtu.be/${esc(b.rev)}" target="_blank" rel="noopener"` : 'aria-disabled="true"'}>Review</a></div>`;
 }
