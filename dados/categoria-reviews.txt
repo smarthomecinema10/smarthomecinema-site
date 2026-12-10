@@ -1,0 +1,72 @@
+# Categoria (tecnologia de imagem) dos projetores testados no canal, pelo id do review.
+# Formato: id do vídeo|categoria (LCD, DLP ou 3LCD)|modelo (só para referência)
+# Vale só quando a planilha não diz a categoria na coluna F; o que estiver na planilha tem prioridade.
+# Fonte: título, descrição ou palavras-chave do vídeo; quando o vídeo não diz, ficha técnica/manual do modelo.
+ZhaY1DHnvt8|LCD|E700 Pro
+bGT_7Wh5J4o|LCD|Thundeal TDA6
+La3nwOoedvY|LCD|Bettdow AC1099
+CxXxaAamUUQ|LCD|Bettdow AC1093
+M9W5XK2hWHs|LCD|Cubelite Max
+8HFFoQ6cBa4|DLP|Vidda C3 Pro
+h4-VvKY4evs|3LCD|Epson EF-21
+hjb0rZ_jVrg|LCD|Cubelite E1
+5U9qRJRDTM4|DLP|Optoma A1 Pro
+1r6U3hYP-mI|LCD|Thundeal TD80W
+IMZOdO3aYjI|LCD|Wzatco P20 Plus
+FWAFEbUwPcM|LCD|Byintek Love U14
+H5fpHlFxxTo|LCD|Thundeal TD98W 2025
+NIwQN1umk8E|LCD|Alincoo D7W
+2D70luR2gTs|LCD|Wanbo T2 Ultra
+R9Q1m16WMN4|LCD|Horlat T09
+FV4BzXGu8kA|LCD|Netcom HQ10W
+lNO6LxeGf08|LCD|Touyinger Q11W
+6WsISRveAx8|LCD|Thundeal TD97 Pro
+nw7lBRX0JMA|DLP|Alincoo S10
+rvkRv0c-4Ew|LCD|Caiwei A12AB
+5C96lS1W0Y4|LCD|Everycom R15
+m2ql5JEsLWc|DLP|Samsung The Freestyle 2
+xn6jXiJJFms|LCD|Everycom YG627
+Ex3s2nR93kE|LCD|Wzatco A20
+wa_hsPhZZe8|DLP|Hisense Vidda C1
+VRkM4ifgo-M|LCD|Light Unicorn T28
+qeXAmOWQQj0|DLP|Dangbei Mars Pro
+w_5nH9Pq3H4|DLP|Byintek P19 Pro
+H33L_y7laZE|DLP|LG Cinebeam HU70LA
+9OQnewEcMuc|LCD|Hongtop S30 Max
+WsXOtUfu_fE|DLP|Touyinger K2
+Zs4fbj3YeIs|LCD|Zeemr D1 Pro
+9aLlPwvjuvE|LCD|Touyinger ET31
+TcG1wzS1xJs|LCD|Everycom T5W
+AJGg-g8tfSk|DLP|XGIMI MoGo 2 Pro
+mQsXpZlJKM4|LCD|Caiwei A15
+4zY9p_PilJo|LCD|Touyinger Q10W Pro
+Z9tAGf_6rJY|LCD|Everycom YG625
+Eqwa2KWPYHU|LCD|Everycom R11
+fTNoDIiA-og|LCD|Touyinger Q10W
+di6k0aXJdwE|LCD|Everycom HQ9W
+2xnRf9gf0f0|LCD|Touyinger H5
+_SPOvP2tcLk|LCD|Thundeal TD97
+UlpfW8xtTtU|LCD|Wanbo X1
+ktqKCD7d08k|DLP|Xiaomi Mi Smart Compact
+# Bettdow: todos LCD, menos o AC1095 (DLP), conforme o canal em 10/12/2026
+yK3Ka2ExRtM|LCD|Bettdow AC1085
+meOyLP1Nnzs|LCD|Bettdow AC1082
+VHVdNj4zWuk|LCD|Bettdow AC1057
+BTq_5IioSMU|LCD|Bettdow AC1059
+Gh9Ms7ivLs8|LCD|Bettdow AC1051
+Ax52QjllmEY|LCD|Bettdow P1 AC1038
+Hkj7eGlzNdc|LCD|Bettdow P2 AC1037
+wqRVGtlMhSE|LCD|Bettdow S2 AC1035
+B_WOvIRfBIo|LCD|Bettdow AC1020
+# Confirmados como LCD pelo canal em 10/12/2026:
+HVqIth2WkIk|LCD|Lenovo L5
+mdY1GfRV7YQ|LCD|Touyinger D8
+dTxNxjI5QvA|LCD|Light Unicorn M6 Pro
+TG8UQUpDaX0|LCD|Light Unicorn X7
+rGZmLwthGjk|LCD|Polaring P7 Pro
+Q_odnC1gRE4|LCD|Polaring A2 Pro
+ZludNrHi3mE|LCD|PCTOP PC4000
+VDBra5DaUQw|LCD|HDAYPRO HD300
+DDBWaW3OJIc|LCD|Betec BT960
+Gq4PEr-ZmQA|LCD|Betec BT950
+zs79I_MD-Bs|LCD|BlitzWolf VP11

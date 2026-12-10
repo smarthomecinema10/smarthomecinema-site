@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>smart HOME cinema · Projetores</title>
+<meta name="description" content="Os projetores testados no canal smart HOME cinema: preço do dia no AliExpress e Mercado Livre, cupons, brilho, input lag e o review completo de cada modelo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="smart HOME cinema">
+<meta property="og:title" content="smart HOME cinema · Projetores testados com cupom">
+<meta property="og:description" content="Os projetores testados no canal: preço do dia, cupons, brilho, input lag e o review completo de cada modelo.">
+<meta property="og:image" content="https://smarthomecinema.com.br/img/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://smarthomecinema.com.br/">
+<link rel="canonical" href="https://smarthomecinema.com.br/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0a08">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icone-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Lilita+One&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: vitrine de um canal de reviews, animada como as thumbs, mas fácil de comprar
+   IDEA a sala de cinema do canal: tela acesa, feixe do projetor, poltronas vermelhas; cupons como ingressos
+   PICTURE a tela de cinema exibindo o último review, com o feixe saindo de um projetor e poltronas na frente
+   COLOUR preto quente, dourado do logo SHC, vermelho da sala; creme para texto
+   TYPE Lilita One (letra grossa das thumbs) + Nunito Sans
+   LAYOUT laptop: título e números à esquerda, tela à direita; celular: título, tela, números */
+:root{color-scheme:dark;--bg:#0e0a08;--bg2:#17110d;--card:#1d1612;--line:#3a2c22;--ink:#f6ecdc;--mut:#c2b19c;--gold:#e7b73f;--gold2:#ffd76a;--red:#c9232c;--red2:#7a0f16;--ok:#7fd48a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05}
+h2{font-size:clamp(30px,4vw,44px);margin:0 0 8px;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mut);max-width:62ch;margin:0 0 22px}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:rgba(14,10,8,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px var(--gold)}
+.brand b{font-family:"Lilita One",sans-serif;font-weight:400;font-size:20px;line-height:1}
+.brand small{display:block;color:var(--mut);font-size:13px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;color:var(--mut)}
+nav a:hover{color:var(--ink);background:var(--card)}
+.search{margin-left:auto;display:flex;gap:8px;align-items:center}
+.search input{width:min(240px,46vw);height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);padding:0 14px;font-size:16px}
+.sub{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:12px;background:var(--red);font-weight:800;text-decoration:none;white-space:nowrap}
+.sub:hover{background:#e0303a}
+
+/* banner da planilha */
+.banner{position:relative;height:clamp(150px,21vw,300px);overflow:hidden;background:#120405;border-bottom:1px solid var(--line)}
+.banner .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner .ppl{position:absolute;bottom:0;left:42%;height:100%;width:auto;filter:drop-shadow(0 8px 24px rgba(0,0,0,.55))}
+.banner .lg{position:absolute;top:6%;left:calc(42% + clamp(100px,15vw,215px));height:54%;width:auto;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+@media(max-width:620px){.banner .ppl{left:30%}.banner .lg{left:auto;right:4%;height:44%}}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 75% 30%,#3a0b0f 0%,#1a0708 45%,var(--bg) 80%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:clamp(38px,5vw,62px);line-height:1;letter-spacing:.005em;margin:0 0 16px;text-wrap:balance}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:10px;margin-top:22px}
+.stat{background:rgba(29,22,18,.75);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-family:"Lilita One",sans-serif;font-weight:400;font-size:28px;color:var(--gold2);line-height:1.1;white-space:nowrap}
+.stat span{color:var(--mut);font-size:14px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:12px;font-weight:800;text-decoration:none;border:0;cursor:pointer}
+.btn.gold{background:linear-gradient(#ffd76a,#e0a92c);color:#2a1a05}
+.btn.gold:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;border:1.5px solid var(--gold);color:var(--gold2)}
+.btn.ghost:hover{background:rgba(231,183,63,.12)}
+.btn[aria-disabled=true]{background:#2b221c;color:#8d7d6c;pointer-events:none}
+
+.stage{position:relative;aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:radial-gradient(90% 70% at 60% 40%,#5a1016,#260709 60%,#120405);box-shadow:inset 0 0 120px rgba(0,0,0,.7)}
+.stage .beam{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.screen{position:absolute;left:22%;top:8%;width:72%;aspect-ratio:16/9;border-radius:6px;border:5px solid #0b0706;box-shadow:0 0 0 1px #4a2a1a,0 0 60px rgba(255,190,120,.35);overflow:hidden;background:#000;text-decoration:none}
+.screen img{width:100%;height:100%;object-fit:cover}
+.screen span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:800;font-size:clamp(12px,1.3vw,15px)}
+.proj{position:absolute;left:1.5%;bottom:13%;width:17%}
+.seats{position:absolute;left:0;right:0;bottom:0;width:100%;height:24%}
+
+/* cupons */
+.coupons{background:var(--bg2);border-block:1px solid var(--line)}
+.camp{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:18px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;font-weight:800;font-size:14px;background:#2a1f18;border:1px solid var(--line)}
+.pill.on{color:var(--ok);border-color:#35583a}
+.pill.off{color:#ffb4a8;border-color:#6b2a24}
+.tickets{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.ticket{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,#2b1d12,#1f1610);border:1.5px dashed #6b5232}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--bg2)}
+.ticket::before{left:-9px}.ticket::after{right:-9px}
+.ticket .off{font-family:"Lilita One",sans-serif;font-size:26px;color:var(--gold2);line-height:1;white-space:nowrap}
+.ticket .min{color:var(--mut);font-size:14px;grid-column:1}
+.ticket.extra{border-color:#8a2a2a;background:linear-gradient(135deg,#2e1314,#1f1110)}
+.code{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 10px;border-radius:9px;border:1px solid #6b5232;background:#120c08;font-weight:800;letter-spacing:.04em;cursor:pointer;white-space:nowrap}
+.code:hover{border-color:var(--gold)}
+.code.done{border-color:var(--ok);color:var(--ok)}
+.ticket .code{grid-row:1/3;grid-column:2}
+.hint{color:var(--mut);font-size:14px;margin-top:14px}
+
+/* mercado livre */
+.mlgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ml{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;text-decoration:none;transition:border-color .15s}
+.ml:hover{border-color:#ffe600}
+.ml .pic{width:92px;height:92px;border-radius:12px;background:#fff;display:grid;place-items:center;overflow:hidden}
+.ml .pic img{width:100%;height:100%;object-fit:contain}
+.ml b{display:block;font-size:15px;line-height:1.3}
+.ml .pr{display:block;font-family:"Lilita One",sans-serif;font-size:24px;color:var(--gold2);line-height:1.15;white-space:nowrap}
+.ml .drop{display:block;font-size:13px;font-weight:800;color:var(--ok)}
+.ml .low{display:block;font-size:13px;color:var(--mut)}
+.mlbadge{display:inline-block;margin-top:4px;padding:1px 8px;border-radius:6px;background:#ffe600;color:#2d3277;font-size:12px;font-weight:800}
+
+/* catálogo */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px}
+.tab{flex:none;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:800}
+.tab[aria-pressed=true]{background:var(--gold);color:#2a1a05;border-color:var(--gold)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.chip{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:transparent;cursor:pointer;font-weight:600;color:var(--mut)}
+.chip[aria-pressed=true]{color:var(--ink);border-color:var(--red);background:rgba(201,35,44,.22)}
+.tools select{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 12px;margin-left:auto;font-size:16px}
+.count{color:var(--mut);font-size:14px;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:#6b5232}
+.thumb{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#3a0b0f,#120405)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb .noimg{position:absolute;inset:0;display:grid;place-items:center;font-family:"Lilita One",sans-serif;font-size:26px;color:var(--gold2);text-align:center;padding:10px}
+.thumb .play{position:absolute;right:10px;bottom:10px;padding:4px 10px;border-radius:8px;background:rgba(0,0,0,.75);font-size:13px;font-weight:800;text-decoration:none}
+.thumb .play:hover{background:var(--red)}
+.thumb .sold{position:absolute;left:10px;top:10px;padding:4px 10px;border-radius:8px;background:#2b221c;color:#ffb4a8;font-size:13px;font-weight:800}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.brandln{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.06em}
+.card h3{font-size:22px;margin:0}
+.tag{color:var(--mut);font-size:14px;margin:0}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.specs div{background:#140f0c;border-radius:10px;padding:6px 8px}
+.specs b{display:block;font-size:16px;white-space:nowrap}
+.specs span{font-size:13px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:2px 9px;border-radius:99px;border:1px solid var(--line);color:var(--mut)}
+.buy{margin-top:auto;display:grid;gap:10px}
+.priceln{display:flex;align-items:end;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.price{font-family:"Lilita One",sans-serif;font-size:28px;color:var(--gold2);line-height:1;white-space:nowrap}
+.price small{display:block;font-family:"Nunito Sans",sans-serif;font-size:13px;color:var(--mut)}
+.store{font-size:13px;font-weight:800;color:var(--mut);white-space:nowrap}
+.buy .btn{width:100%}
+.empty{padding:40px;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:18px}
+
+/* comparar + ranking */
+.cmpwrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:22px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.panel h3{font-size:24px;margin:0 0 12px}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;margin-bottom:14px}
+.pick select{width:100%;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);padding:0 10px;font-size:16px}
+.vs{font-family:"Lilita One",sans-serif;color:var(--red);font-size:22px}
+.crow{display:grid;grid-template-columns:minmax(0,1fr) 7.5em minmax(0,1fr);gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.crow .lbl{text-align:center;color:var(--mut);font-size:14px}
+.bar{display:flex;align-items:center;gap:8px}
+.bar.l{flex-direction:row-reverse}
+.bar i{display:block;height:12px;border-radius:6px;background:#4a3a2c}
+.bar.win i{background:var(--gold)}
+.bar b{white-space:nowrap;font-size:15px}
+.rank{display:grid;gap:10px}
+.rtabs{flex-wrap:wrap;overflow:visible}.rtabs .tab{min-height:36px;padding:0 12px;font-size:13px}
+.rk{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:4px 10px;align-items:center}
+.rk .n{font-family:"Lilita One",sans-serif;color:var(--gold2);font-size:22px;grid-row:1/3}
+.rk .nm{font-weight:800;font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.rk .nm b{color:var(--gold2);white-space:nowrap}
+.rk .tr{height:10px;border-radius:5px;background:#2b211a;overflow:hidden}
+.rk .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold))}
+
+/* acessórios */
+.accs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.acc{display:flex;justify-content:space-between;align-items:center;gap:10px 16px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.acc b{display:block;margin-bottom:6px}
+.accr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ap{font-weight:800;color:var(--gold2);white-space:nowrap}
+.chipl{font-size:13px;padding:2px 9px;border-radius:99px;border:1px solid var(--red);text-decoration:none}
+@media(max-width:760px){.accs{grid-template-columns:minmax(0,1fr)}}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.rev{text-decoration:none;display:grid;gap:8px}
+.rev img{border-radius:14px;aspect-ratio:16/9;object-fit:cover;width:100%;border:1px solid var(--line)}
+.rev b{font-size:15px;line-height:1.35}
+.rev span{color:var(--mut);font-size:13px}
+.rev:hover b{color:var(--gold2)}
+
+footer{background:#080605;border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px}
+footer p{color:var(--mut);font-size:14px;margin:6px 0}
+.proto{display:inline-block;margin-top:10px;font-size:13px;color:#8d7d6c}
+
+@media(max-width:900px){.revs{grid-template-columns:repeat(2,minmax(0,1fr))}.cmpwrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .stage{order:2}.hero .after{order:3}footer .wrap{grid-template-columns:minmax(0,1fr)}nav{display:none}.search{margin-left:auto}}
+@media(max-width:600px){.search input{width:100%}.search{width:100%;order:3}.tools select{margin-left:0;width:100%}.crow{grid-template-columns:minmax(0,1fr) 5.5em minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}}
+/* no celular o menu some, mas o link para a página de telas continua */
+@media(max-width:760px){nav{display:flex}nav a:not(.tl){display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="logo.jpg" alt="Logo SHC"><span><b>smart HOME cinema</b><small>Projetores testados no canal</small></span></a>
+    <nav aria-label="Seções"><a href="#projetores">Projetores</a><a href="#cupons">Cupons</a><a href="#mercado-livre">Mercado Livre</a><a href="#comparar">Comparar</a><a href="#acessorios">Acessórios</a><a class="tl" href="telas.html">Telas</a><a href="#reviews">Reviews</a></nav>
+    <div class="search">
+      <input id="q" type="search" placeholder="Buscar projetor…" aria-label="Buscar projetor">
+      <a class="sub" href="https://www.youtube.com/@smartHOMEcinema10?sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se</a>
+    </div>
+  </div>
+</header>
+
+<div class="banner" role="img" aria-label="smart HOME cinema">
+  <img class="bg" src="img/banner.jpg" alt="">
+  <img class="ppl" src="img/foto.png" alt="">
+  <img class="lg" src="img/logo-shc.png" alt="SHC Smart Home Cinema">
+</div>
+
+<section class="band hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>OS PROJETORES TESTADOS EM NOSSO CANAL, COM O CUPOM CERTO PRA PAGAR MENOS</h1>
+      <p class="lead">Cada modelo da lista passou pelo canal: brilho, input lag, preço do dia e o review completo. Escolha a faixa de preço, copie os cupons e compre pelo link.</p>
+      <div class="cta"><a class="btn gold" href="#projetores">Ver os projetores</a><a class="btn ghost" href="#cupons">Cupons do AliExpress</a></div>
+    </div>
+    <a class="stage" id="stage" href="https://youtu.be/La3nwOoedvY" target="_blank" rel="noopener" aria-label="Assistir ao último review">
+      <svg class="beam" viewBox="0 0 100 62.5" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="bm" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fff3d6" stop-opacity=".55"/><stop offset="1" stop-color="#ffd9a0" stop-opacity=".06"/></linearGradient></defs>
+        <polygon points="13,49.5 22,5 94,5 94,45.5" fill="url(#bm)"/>
+      </svg>
+      <span class="screen"><img src="thumbs/hero.jpg" alt=""><span>Último review: Bettdow AC1099</span></span>
+      <svg class="proj" viewBox="0 0 120 70" aria-hidden="true">
+        <rect x="6" y="14" width="100" height="44" rx="12" fill="#1b1411"/><rect x="6" y="14" width="100" height="10" rx="6" fill="#2c221c"/>
+        <circle cx="86" cy="38" r="15" fill="#0b0807" stroke="#e7b73f" stroke-width="3"/><circle cx="86" cy="38" r="7" fill="#fff1c9"/>
+        <rect x="18" y="32" width="40" height="5" rx="2.5" fill="#3a2c22"/><rect x="18" y="41" width="28" height="5" rx="2.5" fill="#3a2c22"/>
+        <rect x="16" y="58" width="12" height="6" rx="2" fill="#0b0807"/><rect x="84" y="58" width="12" height="6" rx="2" fill="#0b0807"/>
+      </svg>
+      <svg class="seats" viewBox="0 0 400 60" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs><linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8e1820"/><stop offset="1" stop-color="#2a0507"/></linearGradient>
+          <g id="seat"><path d="M4 60V22Q4 8 18 8H50Q64 8 64 22V60Z" fill="url(#st)"/><path d="M8 24Q8 13 18 13H50Q60 13 60 24" fill="none" stroke="#c9454c" stroke-opacity=".5" stroke-width="2"/><rect x="0" y="34" width="10" height="26" rx="4" fill="#3a080b"/><rect x="58" y="34" width="10" height="26" rx="4" fill="#3a080b"/></g></defs>
+        <use href="#seat" x="40" y="10"/><use href="#seat" x="120" y="4"/><use href="#seat" x="200" y="4"/><use href="#seat" x="280" y="10"/>
+      </svg>
+    </a>
+    <div class="after" style="grid-column:1/-1">
+      <div class="stats" id="stats"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band coupons" id="cupons">
+  <div class="wrap">
+    <h2>Cupons do AliExpress</h2>
+    <div class="camp" id="camp"></div>
+    <div class="tickets" id="tickets"></div>
+    <p class="hint">Use o cupom do AliExpress junto com o cupom da loja que aparece em cada projetor. Toque no código para copiar.</p>
+  </div>
+</section>
+
+<section class="band" id="mercado-livre">
+  <div class="wrap">
+    <h2>Ofertas do Mercado Livre</h2>
+    <div class="camp" id="mlinfo"></div>
+    <div class="mlgrid" id="mlgrid"><div class="empty">Carregando preços…</div></div>
+    <p class="hint">Um robô confere estes preços direto no Mercado Livre várias vezes por dia. O valor final pode mudar no carrinho.</p>
+  </div>
+</section>
+
+<section class="band" id="projetores" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <h2>Projetores testados</h2>
+    <p class="lead">Do menor para o maior preço em cada faixa. Os esgotados ficam no fim de cada faixa, e os modelos sem oferta no momento aparecem no último grupo, com o review.</p>
+    <div class="tabs" id="tabs" role="group" aria-label="Faixa de preço"></div>
+    <div class="tools">
+      <button class="chip" data-f="selado" aria-pressed="false">Selado</button>
+      <button class="chip" data-f="dlp" aria-pressed="false">DLP</button>
+      <button class="chip" data-f="gtv" aria-pressed="false">Google TV</button>
+      <button class="chip" data-f="cupom" aria-pressed="false">Com cupom da loja</button>
+      <button class="chip" data-f="disp" aria-pressed="false">Só disponíveis</button>
+      <select id="sort" aria-label="Ordenar">
+        <option value="preco" selected>Menor preço</option><option value="rec">Ordem da planilha</option>
+        <option value="ansi">Mais brilho</option><option value="lag">Menor input lag</option>
+      </select>
+      <div class="count" id="count"></div>
+    </div>
+    <div class="grid" id="grid"><div class="empty">Carregando a planilha…</div></div>
+  </div>
+</section>
+
+<section class="band" id="comparar">
+  <div class="wrap">
+    <h2>Compare dois modelos</h2>
+    <p class="lead">Brilho e input lag dos meus reviews, preço da planilha. A barra dourada marca quem vence em cada item.</p>
+    <div class="cmpwrap">
+      <div class="panel">
+        <div class="pick"><select id="ca" aria-label="Primeiro projetor"></select><span class="vs">VS</span><select id="cb" aria-label="Segundo projetor"></select></div>
+        <div id="cmp"></div>
+      </div>
+      <div class="panel">
+        <h3>Projetor mais brilhante da lista</h3>
+        <div class="tabs rtabs" id="rtabs" role="group" aria-label="Faixa de preço do ranking"></div>
+        <div class="rank" id="rank"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="acessorios" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <h2>Acessórios que valem a pena</h2>
+    <p class="lead">Telas, suportes e o que mais completa o setup. Os itens com envio do Brasil chegam mais rápido.</p>
+    <div class="accs" id="accs"></div>
+  </div>
+</section>
+
+<section class="band" id="reviews">
+  <div class="wrap">
+    <h2>Últimos vídeos do canal</h2>
+    <p class="lead">Direto do YouTube. Na versão final esta lista se atualiza sozinha.</p>
+    <div class="revs" id="revs"></div>
+    <div class="cta"><a class="btn ghost" href="https://www.youtube.com/@smartHOMEcinema10/videos" target="_blank" rel="noopener">Ver todos os vídeos</a></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#inicio"><img src="logo.jpg" alt=""><span><b>smart HOME cinema</b><small>@smartHOMEcinema10</small></span></a>
+      <p>Reviews, dicas e ideias para montar sua casa inteligente e seu cinema em casa.</p>
+      <a class="sub" style="margin-top:10px" href="https://www.youtube.com/@smartHOMEcinema10?sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se no canal</a>
+    </div>
+    <div>
+      <p><b style="color:var(--ink)">Aviso de afiliado.</b> Alguns links desta página são de afiliado: quando você compra por eles, o canal recebe uma pequena comissão, sem custo extra para você. Isso ajuda a manter os reviews independentes.</p>
+      <p>Preços e cupons mudam a qualquer momento. Confira o valor final na loja antes de pagar.</p>
+      <p><a href="privacidade.html">Privacidade e links de afiliado</a></p>
+      <span class="proto">Lista atualizada em 10/12/2026</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const LATEST = [
+  ["La3nwOoedvY","Conheça o Projetor AC1099 da Bettdow! Review completo","2026-11-29"],
+  ["8RYpMQsT-GQ","LIVE 11/11 - Papo sobre as Promoções!","2026-11-11"],
+  ["7EO1cWQcyXQ","O MELHOR da marca! Projetor Thundeal TD99W Review","2026-11-01"],
+  ["XogrmjrHpzA","Projetor Vidda M2 Pro: o 4K pra RESOLVER seu Home Cinema","2026-10-28"],
+  ["3p6D7HauT4I","Vale a pena o Byintec Magic 1 One? Review Completo!","2026-10-12"],
+  ["3DCBIdhV62A","Progaga PG370 Max: Vale a pena? Review completo","2026-09-17"],
+  ["CxXxaAamUUQ","Mini Projetor Bettdow AC1093 Review - UM BOM COMEÇO!","2026-09-05"],
+  ["CK018dczLFk","TOP pra CINEMA e JOGOS! Projetor LOVE U14 PRO Byintek","2026-08-22"]
+];
+const CHANNEL = { subs: "92,8 mil", videos: "273" };
+// vídeos de projetor do canal smart HOME cinema (reviews, comparativos e especiais, conferidos no YouTube em 09/12/2026);
+// projetor da planilha cujo vídeo não é do canal não aparece no site
+const OWN = new Set("La3nwOoedvY 7EO1cWQcyXQ XogrmjrHpzA 3p6D7HauT4I 3DCBIdhV62A CxXxaAamUUQ CK018dczLFk KjWpgFb6uUU CIjU0RYjqas yK3Ka2ExRtM meOyLP1Nnzs N4McT-8sm1Y S-_A5HlpvD8 kpPZG8unUgg 6bPe7z49ols WA0LIylviIk ZFPScSRiv4A JqUxeHAr90Y 6U0vAgXUDwQ N1ry2qOmuII 3R17-l4j1YE G23X5ouOyco kK_nsfjpxd4 TGbkZWDEiVs J9cLXREDxzk jqD7GO4ucb0 Dcyj_ZXPq_I xg4gvP8sihE Ku-IIKgmA7I 7kNQCh4fZY8 CIEzqDL2YGA AMnaYFYC2ek 8blCfaUQcpo 6WwN5GKSKOk lB2XNntcXss M9W5XK2hWHs mjTcP3JpmRo vYKA43rW4uQ hHyULFuyCOg 8HFFoQ6cBa4 Zau52m_c9I4 SuN3NJ9d8jA GgI2r02sSok sveYv_lkRBk cQ-0J4HUmIM SYAEwzsZ6Yc ahwHw9MroO8 VHVdNj4zWuk h4-VvKY4evs hjb0rZ_jVrg 9saS4Z-UT-I GLOCzuafQiw qFVoORNUqiQ JxqQtmRdpQA LxJgcWivfxA BTq_5IioSMU TZ1nAypbddY 5U9qRJRDTM4 KZ4-LXFqDZg Mqz7Foa6eV0 VnUjtk8YVL0 1r6U3hYP-mI 1lMbkuR9PTM h5UZ82CVupM Az0ZbCmIqwg mOpNImgEH3Y fSoaovEQOJg Yk7nTMygOHE IMZOdO3aYjI tPJhC1RUwgY Gh9Ms7ivLs8 FWAFEbUwPcM H5fpHlFxxTo NIwQN1umk8E Ksow0e5qH2s 2D70luR2gTs a8EVrDjvXrE DdKyjDqdqlw SBExHtap5qM eEA59Wg_7lQ v24zxcUk82g NiMWhFBNQHo n7UCOVDduRI CEfvTf8FLzM hqhZQ4wGA6k MSTpnOTYm6I yy39Y3cdTyo brZcBKtHUzs R9Q1m16WMN4 0eiw693dA8o 0HncIbSnbt8 0257dwwavOc uP5-fma5TvU uehfQAuxU-4 Ax52QjllmEY KkCJe2P0AXg VfUt3VsspW4 FV4BzXGu8kA lNO6LxeGf08 VDBra5DaUQw tZ2aaWS05T8 Hkj7eGlzNdc 6WsISRveAx8 nw7lBRX0JMA wqRVGtlMhSE ew5TqTQFZdg PclUVYxZBCU rvkRv0c-4Ew ZhaY1DHnvt8 KR8h_5tinhk 5C96lS1W0Y4 m2ql5JEsLWc xn6jXiJJFms Ex3s2nR93kE B_WOvIRfBIo LoqaeOIQhwk Y-F6dxMLtbs KxLI4n314P8 dTxNxjI5QvA DOEQeZb1g5c rGZmLwthGjk ZludNrHi3mE NUemy0c9R7M wa_hsPhZZe8 QPUNjgE5-k8 VRkM4ifgo-M 7k7gGNbWeUM qeXAmOWQQj0 w_5nH9Pq3H4 H33L_y7laZE 8WrMVFx52D8 9OQnewEcMuc DxLIuEaGk7M GGjwXfnUgj4 xqWu1fKvbjE fF-Bf_o1jyQ WsXOtUfu_fE FT1XBC3weAw mdY1GfRV7YQ Zs4fbj3YeIs 9aLlPwvjuvE TcG1wzS1xJs AJGg-g8tfSk mQsXpZlJKM4 I_BQk49L9Kc WeD4npzIS6c Q_odnC1gRE4 Sr2QPHOS37s DDBWaW3OJIc 4zY9p_PilJo Z9tAGf_6rJY bGT_7Wh5J4o Gq4PEr-ZmQA Eqwa2KWPYHU frg_i884qcQ IQk-ZgAhYfs iD69mcC0xx8 fTNoDIiA-og di6k0aXJdwE rcGEpNW_vCI 2xnRf9gf0f0 _SPOvP2tcLk oOjdNq4mt0Y UXewVnPZKos 06l3nbdBpgo iHl6LW-IttY TG8UQUpDaX0 nXZ8ByDdxpw HVqIth2WkIk zs79I_MD-Bs VfbHyz_btj0 UlpfW8xtTtU ktqKCD7d08k IVWNACgiOv4 PkOiR8jTMnA".split(" "));
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brl = n => "R$ " + Math.round(n).toLocaleString("pt-BR");
+const num = t => { const m = String(t || "").match(/(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,2}))?/); return m ? parseFloat(m[1].replace(/\./g, "") + (m[2] ? "." + m[2] : "")) : null; };
+const isUrl = t => /^https?:\/\//i.test(String(t).trim());
+const ytId = t => (String(t).match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/) || [])[1] || null;
+
+function parseCSV(txt) {
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < txt.length; i++) {
+    const c = txt[i];
+    if (q) { if (c === '"') { if (txt[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n") { row.push(cell.replace(/\r$/, "")); rows.push(row); row = []; cell = ""; }
+    else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+
+function store(url) {
+  if (/meli\.la|mercadoli[vb]re/i.test(url)) return "Mercado Livre";
+  if (/amzn|amazon/i.test(url)) return "Amazon";
+  return "AliExpress";
+}
+
+function parseSheet(rows) {
+  const coupons = [], products = [], acc = []; let campaign = "", faixa = null, inProd = false, seenSection = false, mode = "";
+  rows.forEach(r => {
+    const a = (r[0] || "").trim(), oculta = (r[7] || "").trim() === "1";
+    if (/^ITENS QUE VALEM/i.test(a)) { mode = "acc"; inProd = false; return; }
+    // linha oculta na planilha: só os projetores voltam ao site; cupons e acessórios ocultos ficam de fora
+    if (oculta && (mode === "acc" || !seenSection)) return;
+    if (mode === "acc") {
+      if (/^(OUTRAS OFERTAS|ALGUMAS OFERTAS|\*)/i.test(a)) mode = "fim";
+      if (!a || /^(ITENS|MODELO)$/i.test(a) || mode === "fim") return;
+      if (/unitv|liberado vital/i.test(a)) return; // IPTV irregular: fora do site
+      if (/silvercine/i.test(a)) return; // pedido do canal: sem link de compra da Silvercine (fica só o review)
+      let link = (r[3] || "").trim(); if (link && !isUrl(link) && /^www\./i.test(link)) link = "https://" + link;
+      const cup = (r[1] || "").replace(/^CUPOM:\s*/i, "").trim();
+      acc.push({ name: a, cup, price: (r[2] || "").trim(), url: isUrl(link) ? link : null, br: /no brasil/i.test(r[4] || ""), rev: ytId(r[4] || "") });
+      return;
+    }
+    if (/^MELHORES OFERTAS/i.test(a)) {
+      seenSection = true; inProd = false;
+      const m = a.match(/(ATÉ|ACIMA DE)\s*R\$\s*([\d.]+)/i);
+      faixa = m ? (/ACIMA/i.test(m[1]) ? "Acima de " : "Até ") + brl(num(m[2])) : a;
+      return;
+    }
+    if (a === "Modelos") { inProd = true; return; }
+    if (!seenSection) {
+      if (/^PROMO\s/i.test(a)) campaign = a;
+      const off = /R\$\s*\d+\s*OFF/i;
+      if (off.test(a) && (r[1] || "").trim()) coupons.push({ d: a, c: r[1].trim() });
+      if (off.test(r[2] || "") && (r[3] || "").trim()) coupons.push({ d: r[2], c: r[3].trim(), x: 1 });
+      if (off.test(r[2] || "") && (r[4] || "").trim() && !/PROMO/i.test(r[4])) coupons.push({ d: r[2], c: r[4].trim(), x: 1 });
+      return;
+    }
+    if (!inProd || !a) return;
+    const [full, cup = "", pr = "", link = "", rev = "", pan = "", lag = ""] = r.map(x => (x || "").trim());
+    const parts = full.split(/\s+-\s+/);
+    const model = parts[0].trim(), tag = parts.slice(1).join(" - ").replace(/!+$/, "!").trim();
+    const p = {
+      faixa, model, tag, brand: model.split(/\s+/)[0].toUpperCase(),
+      price: num(pr), priceTxt: pr, x12: /12x/i.test(pr),
+      url: isUrl(link) ? link : null, rev: ytId(rev),
+      sold: /esgotad|sem estoque/i.test(cup + " " + full + " " + link) || !isUrl(link),
+    };
+    p.store = p.url ? store(p.url) : "";
+    if (!/esgotad/i.test(cup) && cup) {
+      p.cupVal = num((cup.match(/\(R\$\s*[\d.,]+\)/) || [])[0]);
+      p.codes = (cup.replace(/\(.*?\)/g, "").match(/\b[A-Z0-9]{5,}\b/g) || []).filter(c => !/^(CUPOM|ESGOTADO|ESTOQUE|PAGINA)$/.test(c));
+      if (!p.codes.length) p.cupNote = cup;
+    }
+    if (pan && !isUrl(pan)) {
+      p.panel = /3\s*LCD/i.test(pan) ? "3LCD" : /DLP/i.test(pan) ? "DLP" : /LCD/i.test(pan) ? "LCD" : "";
+      p.selado = /selado/i.test(pan);
+      const an = pan.match(/(\d[\d.]*)\s*(ansi|cvia)/i); if (an) { p.ansi = num(an[1]); p.unit = an[2].toUpperCase(); }
+    }
+    if (/DLP|laser/i.test(full) && !p.panel) p.panel = "DLP";
+    if (lag && !isUrl(lag)) {
+      const l = lag.match(/(\d+)\s*ms/); if (l) p.lag = +l[1];
+      const t = lag.match(/(\d[.,]\d+)\s*:\s*1/); if (t) p.tr = t[1].replace(".", ",") + ":1";
+    }
+    p.gtv = /\bGTV\b|google tv|\bATV\b/i.test(full + " " + pan);
+    p.extra = [/bateria/i.test(full) && "Bateria", /3D/.test(full) && "3D", /laser/i.test(full) && "Laser", /4K/i.test(full) && "4K"].filter(Boolean);
+    if (p.rev && OWN.has(p.rev)) products.push(p);
+  });
+  return { coupons, products, campaign, acc };
+}
+
+function copyCode(btn) {
+  const code = btn.dataset.code;
+  const ok = () => { const t = btn.innerHTML; btn.classList.add("done"); btn.textContent = "Copiado!"; setTimeout(() => { btn.classList.remove("done"); btn.innerHTML = t; }, 1600); };
+  try { navigator.clipboard.writeText(code).then(ok, () => { btn.textContent = code; }); } catch (e) { btn.textContent = code; }
+}
+document.addEventListener("click", e => { const b = e.target.closest(".code"); if (b) copyCode(b); });
+document.addEventListener("error", e => {
+  const img = e.target;
+  if (img.tagName === "IMG" && img.closest(".thumb")) { img.replaceWith(Object.assign(document.createElement("div"), { className: "noimg", textContent: img.dataset.name || "" })); }
+}, true);
+
+function campaignStatus(txt) {
+  const m = txt.match(/(\d{1,2})\/(\d{1,2})\s*a\s*(\d{1,2})\s*de\s*([A-ZÇ]+)\/?(\d{4})/i);
+  if (!m) return null;
+  const meses = ["JANEIRO","FEVEREIRO","MARÇO","ABRIL","MAIO","JUNHO","JULHO","AGOSTO","SETEMBRO","OUTUBRO","NOVEMBRO","DEZEMBRO"];
+  const mi = meses.indexOf(m[4].toUpperCase()); if (mi < 0) return null;
+  const end = new Date(+m[5], mi, +m[3], 23, 59), start = new Date(+m[5], +m[2] - 1, +m[1]);
+  const fmt = d => String(d.getDate()).padStart(2, "0") + "/" + String(d.getMonth() + 1).padStart(2, "0");
+  const now = new Date();
+  return { label: "Campanha " + fmt(start) + " a " + fmt(end), on: now <= end, end: fmt(end) };
+}
+
+function renderCoupons(d) {
+  const st = campaignStatus(d.campaign);
+  $("#camp").innerHTML = st
+    ? `<span class="pill ${st.on ? "on" : "off"}">${st.on ? "Valendo agora" : "Encerrada em " + esc(st.end)}</span><span class="pill">${esc(st.label)}</span>`
+    : "";
+  $("#tickets").innerHTML = d.coupons.map(c => {
+    const m = c.d.match(/R\$\s*([\d.]+)\s*OFF\s*Acima de\s*R\$\s*([\d.]+)/i);
+    const off = m ? brl(num(m[1])) + " OFF" : c.d, min = m ? "em compras acima de " + brl(num(m[2])) : "";
+    const codes = c.c.split(/\s+ou\s+/i);
+    return `<div class="ticket${c.x ? " extra" : ""}"><span class="off">${esc(off)}</span><span class="min">${esc(min)}${c.x ? " · cupom extra" : ""}</span>
+      <button class="code" data-code="${esc(codes[0])}" aria-label="Copiar cupom ${esc(codes[0])}">${esc(codes[0])}</button></div>`;
+  }).join("");
+}
+
+let DATA = null;
+const S = { faixa: "Todos", f: new Set(), sort: "preco", q: "" };
+
+function card(p) {
+  const name = p.model;
+  const thumb = p.rev ? `<img loading="lazy" src="thumbs/${esc(p.rev)}.jpg" alt="" data-name="${esc(name)}">` : `<div class="noimg">${esc(name)}</div>`;
+  const spec = (v, l) => `<div><b>${v ?? "—"}</b><span>${l}</span></div>`;
+  const chips = [p.panel, p.selado && "Selado", p.gtv && "Google TV", ...p.extra].filter(Boolean);
+  const cup = p.codes && p.codes.length
+    ? p.codes.map(c => `<button class="code" data-code="${esc(c)}">${esc(c)}${p.cupVal && p.codes.length === 1 ? " · −" + esc(brl(p.cupVal)) : ""}</button>`).join(" ")
+    : p.cupNote ? `<span class="store">${esc(p.cupNote)}</span>` : "";
+  if (p.semOferta) return `<article class="card">
+    <div class="thumb">${thumb}<a class="play" href="https://youtu.be/${esc(p.rev)}" target="_blank" rel="noopener">▶ Review</a></div>
+    <div class="body">
+      <div><div class="brandln">${esc(p.brand)} · testado no canal</div><h3>${esc(name)}</h3></div>
+      <div class="specs">${spec(p.ansi ? p.ansi.toLocaleString("pt-BR") : null, "ANSI")}${spec(p.lag != null ? p.lag + " ms" : null, "input lag")}${spec(p.tr ? esc(p.tr) : null, "throw ratio")}</div>
+      <div class="buy">
+        <div class="priceln"><span class="price">—<small>sem oferta no momento</small></span></div>
+        <a class="btn ghost" href="https://youtu.be/${esc(p.rev)}" target="_blank" rel="noopener">Assistir ao review</a>
+      </div>
+    </div></article>`;
+  return `<article class="card">
+    <div class="thumb">${thumb}${p.rev ? `<a class="play" href="https://youtu.be/${esc(p.rev)}" target="_blank" rel="noopener">▶ Review</a>` : ""}${p.sold ? `<span class="sold">Esgotado</span>` : ""}</div>
+    <div class="body">
+      <div><div class="brandln">${esc(p.brand)} · ${esc(p.faixa)}</div><h3>${esc(name)}</h3>${p.tag ? `<p class="tag">${esc(p.tag)}</p>` : ""}</div>
+      <div class="specs">${spec(p.ansi ? p.ansi.toLocaleString("pt-BR") : null, p.unit === "CVIA" ? "CVIA" : "ANSI")}${spec(p.lag != null ? p.lag + " ms" : null, "input lag")}${spec(p.tr ? esc(p.tr) : null, "throw ratio")}</div>
+      ${chips.length ? `<div class="chips">${chips.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : ""}
+      <div class="buy">
+        ${cup ? `<div>${cup}</div>` : ""}
+        <div class="priceln">${p.live
+          ? `<span class="price">${esc(brl(p.live))}<small>preço ${esc(p.liveSrc || "do ML")} em ${esc(p.liveWhen)}</small></span>`
+          : `<span class="price">${p.price ? esc(brl(p.price)) : "—"}<small>${p.x12 ? "em até 12x · " : ""}sem cupom</small></span>`}<span class="store">${esc(p.store)}</span></div>
+        <a class="btn gold" ${p.sold ? 'aria-disabled="true"' : `href="${esc(p.url)}" target="_blank" rel="noopener sponsored"`}>${p.sold ? "Indisponível no momento" : "Ver oferta"}</a>
+      </div>
+    </div></article>`;
+}
+
+function renderGrid() {
+  let list = DATA.products.filter(p =>
+    (S.faixa === "Todos" || p.faixa === S.faixa) &&
+    (!S.f.has("selado") || p.selado) && (!S.f.has("dlp") || p.panel === "DLP") &&
+    (!S.f.has("gtv") || p.gtv) && (!S.f.has("cupom") || (p.codes && p.codes.length)) && (!S.f.has("disp") || (!p.sold && !p.semOferta)) &&
+    (!S.q || (p.model + " " + p.tag + " " + p.brand).toLowerCase().includes(S.q)));
+  const key = { preco: p => p.live ?? p.price ?? 1e9, ansi: p => -(p.ansi ?? -1), lag: p => p.lag ?? 1e9 }[S.sort];
+  const fx = DATA.faixas;
+  // cada faixa em bloco (na ordem da planilha), esgotados no fim da faixa, e dentro dela o critério escolhido
+  list = list.map((p, i) => ({ p, i })).sort((a, b) => (fx.indexOf(a.p.faixa) - fx.indexOf(b.p.faixa)) || (a.p.sold - b.p.sold) || (key ? key(a.p) - key(b.p) : 0) || a.i - b.i).map(x => x.p);
+  $("#count").textContent = list.length + (list.length === 1 ? " projetor" : " projetores") + (S.q ? ` para "${S.q}"` : "");
+  $("#grid").innerHTML = list.length ? list.map(card).join("") : `<div class="empty">Nenhum projetor com esses filtros. Tente tirar algum.</div>`;
+}
+
+function renderTabs() {
+  const faixas = ["Todos", ...DATA.faixas];
+  $("#tabs").innerHTML = faixas.map(f => `<button class="tab" aria-pressed="${f === S.faixa}" data-faixa="${esc(f)}">${esc(f)}</button>`).join("");
+}
+
+function renderCompare() {
+  const list = DATA.cmp, a = list[$("#ca").value], b = list[$("#cb").value];
+  const rows = [["Brilho", "ansi", v => v.toLocaleString("pt-BR") + " ANSI", 1], ["Input lag", "lag", v => v + " ms", -1], ["Preço", "price", v => brl(v), -1]];
+  $("#cmp").innerHTML = `<div class="crow"><b>${esc(a.model)}</b><span class="lbl"></span><b style="text-align:right">${esc(b.model)}</b></div>` +
+    rows.map(([l, k, f, dir]) => {
+      const va = a[k], vb = b[k], max = Math.max(va || 0, vb || 0) || 1;
+      const win = (va != null && vb != null && va !== vb) ? ((va - vb) * dir > 0 ? "a" : "b") : "";
+      const bar = (v, side, w) => `<div class="bar ${side}${win === w ? " win" : ""}">${v != null ? `<i style="width:${Math.max(6, v / max * 100) * .7}%"></i><b>${esc(f(v))}</b>` : "<b>—</b>"}</div>`;
+      return `<div class="crow">${bar(va, "l", "a")}<span class="lbl">${l}</span>${bar(vb, "", "b")}</div>`;
+    }).join("") +
+    `<div class="crow"><a class="btn ghost" ${a.rev ? `href="https://youtu.be/${esc(a.rev)}" target="_blank" rel="noopener"` : 'aria-disabled="true"'}>Review</a><span class="lbl"></span><a class="btn ghost" ${b.rev ? `href="https://youtu.be/${esc(b.rev)}" target="_blank" rel="noopener"` : 'aria-disabled="true"'}>Review</a></div>`;
+}
+
+const brl2 = n => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+const quando = s => { const m = String(s || "").match(/(\d{4})-(\d{2})-(\d{2})\s+(\d{2}:\d{2})/); return m ? `${m[3]}/${m[2]} às ${m[4]}` : ""; };
+
+function renderML(ml) {
+  if (!ml) { $("#mlgrid").innerHTML = `<div class="empty">Preços do Mercado Livre indisponíveis no momento.</div>`; return; }
+  const visiveis = new Set([...DATA.products.map(p => p.url), ...DATA.acc.map(a => a.url)].filter(Boolean));
+  const lista = Object.entries(ml.itens || {})
+    .filter(([u, x]) => visiveis.has(u) && x.tipo === "produto" && x.preco)
+    .map(([u, x]) => {
+      const caiu = x.anterior && x.preco < x.anterior ? x.anterior - x.preco : 0;
+      const abaixo = x.referencia && x.preco < x.referencia ? x.referencia - x.preco : 0;
+      return { u, x, caiu, abaixo };
+    })
+    .sort((a, b) => (b.caiu - a.caiu) || (b.abaixo - a.abaixo));
+  $("#mlinfo").innerHTML = `<span class="pill on">Atualizado ${esc(quando(ml.atualizado))}</span><span class="pill">${lista.length} produtos acompanhados</span>`;
+  $("#mlgrid").innerHTML = lista.length ? lista.map(({ u, x, caiu, abaixo }) => {
+    const nome = String(x.nome || x.titulo || "").split(/\s+-\s+/)[0];
+    const info = caiu ? `<span class="drop">Caiu ${esc(brl2(caiu))} desde a última checagem</span>`
+      : abaixo ? `<span class="drop">${esc(brl2(abaixo))} abaixo do preço de referência</span>` : "";
+    const low = x.minimo && x.minimo < x.preco ? `<span class="low">Menor já registrado: ${esc(brl2(x.minimo))}</span>` : "";
+    return `<a class="ml" href="${esc(u)}" target="_blank" rel="noopener sponsored">
+      <span class="pic">${x.imagem ? `<img loading="lazy" src="${esc(x.imagem)}" alt="">` : ""}</span>
+      <span><b>${esc(nome)}</b><span class="pr">${esc(brl2(x.preco))}</span>${info}${low}<span class="mlbadge">Mercado Livre</span></span></a>`;
+  }).join("") : `<div class="empty">Nenhum produto do Mercado Livre na lista agora.</div>`;
+}
+
+function renderAcc() {
+  $("#accs").innerHTML = DATA.acc.map(x => `<div class="acc">
+    <div><b>${esc(x.name)}</b><div class="chips">${x.br ? "<span>Envio do Brasil</span>" : "<span>Importado</span>"}${x.rev ? `<a class="chipl" href="https://youtu.be/${esc(x.rev)}" target="_blank" rel="noopener">▶ Review</a>` : ""}</div></div>
+    <div class="accr">${x.price ? `<span class="ap">${esc(x.price)}</span>` : ""}${x.cup ? `<button class="code" data-code="${esc(x.cup)}">${esc(x.cup)}</button>` : ""}
+    ${x.url ? `<a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener sponsored">Ver oferta</a>` : ""}</div></div>`).join("");
+}
+
+// ranking de brilho separado por faixa de preço (as mesmas faixas da lista de projetores)
+let RK_FAIXA = null;
+function renderRank() {
+  // faixas de preço da lista + "Geral" (todos os projetores) no lugar da aba dos testados sem oferta
+  const GERAL = "Geral";
+  const faixas = [...DATA.faixas.filter(f => f !== SEM_OFERTA && DATA.products.some(p => p.faixa === f && p.ansi && p.unit === "ANSI")), GERAL];
+  if (!faixas.includes(RK_FAIXA)) RK_FAIXA = faixas[0];
+  $("#rtabs").innerHTML = faixas.map(f => `<button class="tab" aria-pressed="${f === RK_FAIXA}" data-faixa="${esc(f)}">${esc(f)}</button>`).join("");
+  const seen = new Set();
+  const top = DATA.products.filter(p => (RK_FAIXA === GERAL || p.faixa === RK_FAIXA) && p.ansi && p.unit === "ANSI").sort((a, b) => b.ansi - a.ansi).filter(p => !seen.has(p.model) && seen.add(p.model)).slice(0, 6);
+  const max = top[0] ? top[0].ansi : 1;
+  $("#rank").innerHTML = top.map((p, i) => `<div class="rk"><span class="n">${i + 1}</span><span class="nm">${esc(p.model)}<b>${p.ansi.toLocaleString("pt-BR")} ANSI</b></span><span class="tr"><i style="width:${p.ansi / max * 100}%"></i></span></div>`).join("");
+}
+
+function renderStatic(d) {
+  const withCup = d ? d.products.filter(p => p.codes && p.codes.length).length : 0;
+  $("#stats").innerHTML = [[CHANNEL.subs, "inscritos"], [CHANNEL.videos, "vídeos no canal"], [d ? d.products.length : "…", "projetores na lista"], [d ? d.coupons.length + withCup : "…", "cupons para copiar"]]
+    .map(([v, l]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("");
+  const fmt = s => { const [y, m, dd] = s.split("-"); return dd + "/" + m + "/" + y; };
+  $("#revs").innerHTML = LATEST.slice(0, 8).map(([id, t, dt]) => `<a class="rev" href="https://youtu.be/${esc(id)}" target="_blank" rel="noopener"><img loading="lazy" src="thumbs/${esc(id)}.jpg" alt=""><b>${esc(t)}</b><span>${fmt(dt)}</span></a>`).join("");
+}
+
+const SEM_OFERTA = "Testados sem oferta no momento";
+const norm = s => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+
+// reviews do canal (dados/reviews-canal.txt: "id|modelo") que não estão na planilha entram como "sem oferta"
+function addReviews(d, txt) {
+  const ids = new Set(), nomes = new Set();
+  d.products.forEach(p => { if (p.rev) ids.add(p.rev); nomes.add(norm(p.model)); nomes.add(norm(p.model.split(/\s+/).slice(1).join(""))); });
+  (txt || "").split(/\r?\n/).forEach(l => {
+    const [id, nome] = l.split("|").map(s => (s || "").trim());
+    if (!/^[\w-]{11}$/.test(id) || !nome || ids.has(id) || nomes.has(norm(nome))) return;
+    ids.add(id);
+    d.products.push({ faixa: SEM_OFERTA, model: nome, tag: "", brand: nome.split(/\s+/)[0].toUpperCase(), rev: id, sold: false, semOferta: true, extra: [] });
+  });
+}
+
+// medições dos reviews (dados/specs-reviews.txt: "id|ansi|lag|throw") preenchem o que a planilha não tem
+function addSpecs(d, txt) {
+  const sp = {};
+  (txt || "").split(/\r?\n/).forEach(l => {
+    if (/^\s*#/.test(l)) return;
+    const [id, a, g, t] = l.split("|").map(s => (s || "").trim());
+    if (/^[\w-]{11}$/.test(id)) sp[id] = { ansi: a ? +a : null, lag: g ? +g : null, tr: t || null };
+  });
+  d.products.forEach(p => {
+    const s = p.rev && sp[p.rev]; if (!s) return;
+    if (p.ansi == null && s.ansi) { p.ansi = s.ansi; p.unit = "ANSI"; }
+    if (p.lag == null && s.lag) p.lag = s.lag;
+    if (!p.tr && s.tr) p.tr = s.tr;
+  });
+}
+
+// categoria dos reviews (dados/categoria-reviews.txt: "id|LCD|modelo") para quem não tem na coluna F da planilha
+function addCategorias(d, txt) {
+  const cat = {};
+  (txt || "").split(/\r?\n/).forEach(l => {
+    if (/^\s*#/.test(l)) return;
+    const [id, c] = l.split("|").map(s => (s || "").trim());
+    if (/^[\w-]{11}$/.test(id) && /^(3LCD|LCD|DLP)$/i.test(c)) cat[id] = c.toUpperCase();
+  });
+  d.products.forEach(p => { if (!p.panel && p.rev && cat[p.rev]) p.panel = cat[p.rev]; });
+}
+
+// reviews cujos projetores ficam fora do site (pedido do canal)
+const REV_FORA = ["uP5-fma5TvU", "fF-Bf_o1jyQ"];
+
+// projetores que o canal quer mostrar como "testados sem oferta no momento" (pelo id do review)
+const REV_SEM_OFERTA = ["MSTpnOTYm6I", "ZhaY1DHnvt8", "Dcyj_ZXPq_I", "6U0vAgXUDwQ"];
+
+// um card por modelo: fica o que tem estoque e o menor preço; specs que faltarem vêm dos repetidos
+function dedupe(d) {
+  const key = p => norm(p.model), best = {};
+  const score = p => [p.semOferta ? 2 : p.sold ? 1 : 0, p.price || 1e9];
+  d.products.forEach(p => {
+    const k = key(p), b = best[k];
+    if (!b) { best[k] = p; return; }
+    const [s1, v1] = score(p), [s2, v2] = score(b);
+    const win = s1 < s2 || (s1 === s2 && v1 < v2) ? p : b, lose = win === p ? b : p;
+    ["ansi", "unit", "lag", "tr", "panel", "rev"].forEach(f => { if (win[f] == null || win[f] === "") win[f] = lose[f]; });
+    best[k] = win;
+  });
+  const keep = new Set(Object.values(best));
+  d.products = d.products.filter(p => keep.has(p));
+}
+
+function boot(d, ml, revTxt, specTxt, ali, catTxt) {
+  DATA = d;
+  addReviews(d, revTxt);
+  addSpecs(d, specTxt);
+  addCategorias(d, catTxt);
+  d.products = d.products.filter(p => !REV_FORA.includes(p.rev));
+  dedupe(d);
+  d.products.forEach(p => { if (REV_SEM_OFERTA.includes(p.rev)) { p.faixa = SEM_OFERTA; p.semOferta = true; } });
+  d.faixas = [...new Set(d.products.map(p => p.faixa))].sort((a, b) => (a === SEM_OFERTA) - (b === SEM_OFERTA));
+  if (ml && ml.itens) d.products.forEach(p => {
+    const x = p.url && ml.itens[p.url];
+    if (x && x.tipo === "produto" && x.preco) { p.live = x.preco; p.liveWhen = quando(x.verificado); p.liveSrc = "do ML"; }
+  });
+  // ali-precos.json: preço atual de cada link do AliExpress (robo/atualizar-precos-ali)
+  if (ali && ali.itens) d.products.forEach(p => {
+    const x = p.url && ali.itens[p.url];
+    if (x && x.preco) { p.live = x.preco; p.liveWhen = quando(x.verificado); p.liveSrc = "no AliExpress"; }
+    else if (x && x.status && x.status !== "ok" && !p.semOferta) p.sold = true; // anúncio removido ou indisponível no Brasil
+  });
+  const seen = new Set();
+  d.cmp = d.products.filter(p => p.ansi && !seen.has(p.model) && seen.add(p.model));
+  const opts = d.cmp.map((p, i) => `<option value="${i}">${esc(p.model)}</option>`).join("");
+  $("#ca").innerHTML = opts; $("#cb").innerHTML = opts;
+  const ix = n => Math.max(0, d.cmp.findIndex(p => p.model.toLowerCase().includes(n)));
+  $("#ca").value = ix("q13w"); $("#cb").value = ix("d10s");
+  renderStatic(d); renderCoupons(d); renderTabs(); renderGrid(); renderCompare(); renderRank(); renderAcc(); renderML(ml);
+
+  $("#rtabs").addEventListener("click", e => { const b = e.target.closest(".tab"); if (!b) return; RK_FAIXA = b.dataset.faixa; renderRank(); });
+  $("#tabs").addEventListener("click", e => { const b = e.target.closest(".tab"); if (!b) return; S.faixa = b.dataset.faixa; renderTabs(); renderGrid(); });
+  document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
+    const f = c.dataset.f; S.f.has(f) ? S.f.delete(f) : S.f.add(f); c.setAttribute("aria-pressed", S.f.has(f)); renderGrid();
+  }));
+  $("#sort").addEventListener("change", e => { S.sort = e.target.value; renderGrid(); });
+  $("#q").addEventListener("input", e => {
+    S.q = e.target.value.trim().toLowerCase(); renderGrid();
+    if (S.q && window.scrollY < $("#projetores").offsetTop - 200) $("#projetores").scrollIntoView();
+  });
+  $("#ca").addEventListener("change", renderCompare); $("#cb").addEventListener("change", renderCompare);
+}
+
+renderStatic(null);
+const mlReq = fetch("ml-precos.json").then(r => r.ok ? r.json() : null).catch(() => null);
+const revReq = fetch("dados/reviews-canal.txt").then(r => r.ok ? r.text() : "").catch(() => "");
+const aliReq = fetch("ali-precos.json").then(r => r.ok ? r.json() : null).catch(() => null);
+const specReq = fetch("dados/specs-reviews.txt").then(r => r.ok ? r.text() : "").catch(() => "");
+const catReq = fetch("dados/categoria-reviews.txt").then(r => r.ok ? r.text() : "").catch(() => "");
+fetch("planilha.csv").then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(t => Promise.all([mlReq, revReq, specReq, aliReq, catReq]).then(([ml, rv, sp, al, ct]) => boot(parseSheet(parseCSV(t)), ml, rv, sp, al, ct)))
+  .catch(err => { $("#grid").innerHTML = `<div class="empty">Não consegui ler a planilha (${esc(err.message)}).</div>`; });
+}
+</script>
+</body>
+</html>
