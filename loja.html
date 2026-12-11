@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>smart HOME cinema · Lojinha do Canal</title>
+<meta name="description" content="Lojinha do Canal smart HOME cinema: projetores novos usados apenas nos testes dos vídeos, vendidos pelo próprio canal no Mercado Livre, com embalagem e acessórios originais.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="smart HOME cinema">
+<meta property="og:title" content="smart HOME cinema · Lojinha do Canal">
+<meta property="og:description" content="Projetores usados só nos testes do canal, à venda com embalagem e acessórios originais.">
+<meta property="og:image" content="https://smarthomecinema.com.br/img/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://smarthomecinema.com.br/loja.html">
+<link rel="canonical" href="https://smarthomecinema.com.br/loja.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0a08">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icone-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Lilita+One&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: vitrine de um canal de reviews, animada como as thumbs, mas fácil de comprar
+   IDEA a sala de cinema do canal: tela acesa, feixe do projetor, poltronas vermelhas; cupons como ingressos
+   PICTURE a tela de cinema exibindo o último review, com o feixe saindo de um projetor e poltronas na frente
+   COLOUR preto quente, dourado do logo SHC, vermelho da sala; creme para texto
+   TYPE Lilita One (letra grossa das thumbs) + Nunito Sans
+   LAYOUT laptop: título e números à esquerda, tela à direita; celular: título, tela, números */
+:root{color-scheme:dark;--bg:#0e0a08;--bg2:#17110d;--card:#1d1612;--line:#3a2c22;--ink:#f6ecdc;--mut:#c2b19c;--gold:#e7b73f;--gold2:#ffd76a;--red:#c9232c;--red2:#7a0f16;--ok:#7fd48a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05}
+h2{font-size:clamp(30px,4vw,44px);margin:0 0 8px;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mut);max-width:62ch;margin:0 0 22px}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:rgba(14,10,8,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px var(--gold)}
+.brand b{font-family:"Lilita One",sans-serif;font-weight:400;font-size:20px;line-height:1}
+.brand small{display:block;color:var(--mut);font-size:13px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;color:var(--mut)}
+nav a:hover{color:var(--ink);background:var(--card)}
+.search{margin-left:auto;display:flex;gap:8px;align-items:center}
+.search input{width:min(240px,46vw);height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);padding:0 14px;font-size:16px}
+.sub{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:12px;background:var(--red);font-weight:800;text-decoration:none;white-space:nowrap}
+.sub:hover{background:#e0303a}
+
+/* banner da planilha */
+.banner{position:relative;height:clamp(150px,21vw,300px);overflow:hidden;background:#120405;border-bottom:1px solid var(--line)}
+.banner .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner .ppl{position:absolute;bottom:0;left:42%;height:100%;width:auto;filter:drop-shadow(0 8px 24px rgba(0,0,0,.55))}
+.banner .lg{position:absolute;top:6%;left:calc(42% + clamp(100px,15vw,215px));height:54%;width:auto;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+@media(max-width:620px){.banner .ppl{left:30%}.banner .lg{left:auto;right:4%;height:44%}}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 75% 30%,#3a0b0f 0%,#1a0708 45%,var(--bg) 80%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:clamp(38px,5vw,62px);line-height:1;letter-spacing:.005em;margin:0 0 16px;text-wrap:balance}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:10px;margin-top:22px}
+.stat{background:rgba(29,22,18,.75);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-family:"Lilita One",sans-serif;font-weight:400;font-size:28px;color:var(--gold2);line-height:1.1;white-space:nowrap}
+.stat span{color:var(--mut);font-size:14px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:12px;font-weight:800;text-decoration:none;border:0;cursor:pointer}
+.btn.gold{background:linear-gradient(#ffd76a,#e0a92c);color:#2a1a05}
+.btn.gold:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;border:1.5px solid var(--gold);color:var(--gold2)}
+.btn.ghost:hover{background:rgba(231,183,63,.12)}
+.btn[aria-disabled=true]{background:#2b221c;color:#8d7d6c;pointer-events:none}
+
+.stage{position:relative;aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:radial-gradient(90% 70% at 60% 40%,#5a1016,#260709 60%,#120405);box-shadow:inset 0 0 120px rgba(0,0,0,.7)}
+.stage .beam{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.screen{position:absolute;left:22%;top:8%;width:72%;aspect-ratio:16/9;border-radius:6px;border:5px solid #0b0706;box-shadow:0 0 0 1px #4a2a1a,0 0 60px rgba(255,190,120,.35);overflow:hidden;background:#000;text-decoration:none}
+.screen img{width:100%;height:100%;object-fit:cover}
+.screen span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:800;font-size:clamp(12px,1.3vw,15px)}
+.proj{position:absolute;left:1.5%;bottom:13%;width:17%}
+.seats{position:absolute;left:0;right:0;bottom:0;width:100%;height:24%}
+
+/* cupons */
+.coupons{background:var(--bg2);border-block:1px solid var(--line)}
+.camp{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:18px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;font-weight:800;font-size:14px;background:#2a1f18;border:1px solid var(--line)}
+.pill.on{color:var(--ok);border-color:#35583a}
+.pill.off{color:#ffb4a8;border-color:#6b2a24}
+.tickets{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.ticket{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,#2b1d12,#1f1610);border:1.5px dashed #6b5232}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--bg2)}
+.ticket::before{left:-9px}.ticket::after{right:-9px}
+.ticket .off{font-family:"Lilita One",sans-serif;font-size:26px;color:var(--gold2);line-height:1;white-space:nowrap}
+.ticket .min{color:var(--mut);font-size:14px;grid-column:1}
+.ticket.extra{border-color:#8a2a2a;background:linear-gradient(135deg,#2e1314,#1f1110)}
+.code{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 10px;border-radius:9px;border:1px solid #6b5232;background:#120c08;font-weight:800;letter-spacing:.04em;cursor:pointer;white-space:nowrap}
+.code:hover{border-color:var(--gold)}
+.code.done{border-color:var(--ok);color:var(--ok)}
+.ticket .code{grid-row:1/3;grid-column:2}
+.hint{color:var(--mut);font-size:14px;margin-top:14px}
+
+/* mercado livre */
+.mlgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ml{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;text-decoration:none;transition:border-color .15s}
+.ml:hover{border-color:#ffe600}
+.ml .pic{width:92px;height:92px;border-radius:12px;background:#fff;display:grid;place-items:center;overflow:hidden}
+.ml .pic img{width:100%;height:100%;object-fit:contain}
+.ml b{display:block;font-size:15px;line-height:1.3}
+.ml .pr{display:block;font-family:"Lilita One",sans-serif;font-size:24px;color:var(--gold2);line-height:1.15;white-space:nowrap}
+.ml .drop{display:block;font-size:13px;font-weight:800;color:var(--ok)}
+.ml .low{display:block;font-size:13px;color:var(--mut)}
+.mlbadge{display:inline-block;margin-top:4px;padding:1px 8px;border-radius:6px;background:#ffe600;color:#2d3277;font-size:12px;font-weight:800}
+
+/* catálogo */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px}
+.tab{flex:none;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:800}
+.tab[aria-pressed=true]{background:var(--gold);color:#2a1a05;border-color:var(--gold)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.chip{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:transparent;cursor:pointer;font-weight:600;color:var(--mut)}
+.chip[aria-pressed=true]{color:var(--ink);border-color:var(--red);background:rgba(201,35,44,.22)}
+.tools select{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 12px;margin-left:auto;font-size:16px}
+.count{color:var(--mut);font-size:14px;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:#6b5232}
+.thumb{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#3a0b0f,#120405)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb .noimg{position:absolute;inset:0;display:grid;place-items:center;font-family:"Lilita One",sans-serif;font-size:26px;color:var(--gold2);text-align:center;padding:10px}
+.thumb .play{position:absolute;right:10px;bottom:10px;padding:4px 10px;border-radius:8px;background:rgba(0,0,0,.75);font-size:13px;font-weight:800;text-decoration:none}
+.thumb .play:hover{background:var(--red)}
+.thumb .sold{position:absolute;left:10px;top:10px;padding:4px 10px;border-radius:8px;background:#2b221c;color:#ffb4a8;font-size:13px;font-weight:800}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.brandln{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.06em}
+.card h3{font-size:22px;margin:0}
+.tag{color:var(--mut);font-size:14px;margin:0}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.specs div{background:#140f0c;border-radius:10px;padding:6px 8px}
+.specs b{display:block;font-size:16px;white-space:nowrap}
+.specs span{font-size:13px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:2px 9px;border-radius:99px;border:1px solid var(--line);color:var(--mut)}
+.buy{margin-top:auto;display:grid;gap:10px}
+.priceln{display:flex;align-items:end;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.price{font-family:"Lilita One",sans-serif;font-size:28px;color:var(--gold2);line-height:1;white-space:nowrap}
+.price small{display:block;font-family:"Nunito Sans",sans-serif;font-size:13px;color:var(--mut)}
+.store{font-size:13px;font-weight:800;color:var(--mut);white-space:nowrap}
+.buy .btn{width:100%}
+.empty{padding:40px;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:18px}
+
+/* comparar + ranking */
+.cmpwrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:22px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.panel h3{font-size:24px;margin:0 0 12px}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;margin-bottom:14px}
+.pick select{width:100%;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);padding:0 10px;font-size:16px}
+.vs{font-family:"Lilita One",sans-serif;color:var(--red);font-size:22px}
+.crow{display:grid;grid-template-columns:minmax(0,1fr) 7.5em minmax(0,1fr);gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.crow .lbl{text-align:center;color:var(--mut);font-size:14px}
+.bar{display:flex;align-items:center;gap:8px}
+.bar.l{flex-direction:row-reverse}
+.bar i{display:block;height:12px;border-radius:6px;background:#4a3a2c}
+.bar.win i{background:var(--gold)}
+.bar b{white-space:nowrap;font-size:15px}
+.rank{display:grid;gap:10px}
+.rtabs{flex-wrap:wrap;overflow:visible}.rtabs .tab{min-height:36px;padding:0 12px;font-size:13px}
+.rk{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:4px 10px;align-items:center}
+.rk .n{font-family:"Lilita One",sans-serif;color:var(--gold2);font-size:22px;grid-row:1/3}
+.rk .nm{font-weight:800;font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.rk .nm b{color:var(--gold2);white-space:nowrap}
+.rk .tr{height:10px;border-radius:5px;background:#2b211a;overflow:hidden}
+.rk .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--gold))}
+
+/* acessórios */
+.accs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.acc{display:flex;justify-content:space-between;align-items:center;gap:10px 16px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.acc b{display:block;margin-bottom:6px}
+.accr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ap{font-weight:800;color:var(--gold2);white-space:nowrap}
+.chipl{font-size:13px;padding:2px 9px;border-radius:99px;border:1px solid var(--red);text-decoration:none}
+@media(max-width:760px){.accs{grid-template-columns:minmax(0,1fr)}}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.rev{text-decoration:none;display:grid;gap:8px}
+.rev img{border-radius:14px;aspect-ratio:16/9;object-fit:cover;width:100%;border:1px solid var(--line)}
+.rev b{font-size:15px;line-height:1.35}
+.rev span{color:var(--mut);font-size:13px}
+.rev:hover b{color:var(--gold2)}
+
+footer{background:#080605;border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px}
+footer p{color:var(--mut);font-size:14px;margin:6px 0}
+.proto{display:inline-block;margin-top:10px;font-size:13px;color:#8d7d6c}
+
+@media(max-width:900px){.revs{grid-template-columns:repeat(2,minmax(0,1fr))}.cmpwrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .stage{order:2}.hero .after{order:3}footer .wrap{grid-template-columns:minmax(0,1fr)}nav{display:none}.search{margin-left:auto}}
+@media(max-width:600px){.search input{width:100%}.search{width:100%;order:3}.tools select{margin-left:0;width:100%}.crow{grid-template-columns:minmax(0,1fr) 5.5em minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}}
+/* telas */
+nav a[aria-current]{color:var(--gold2);background:var(--card)}
+@media(max-width:760px){nav{display:flex}nav a:not(.tl){display:none}}
+.thero{background:radial-gradient(120% 90% at 75% 30%,#3a0b0f 0%,#1a0708 45%,var(--bg) 80%)}
+.thero h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:clamp(38px,5vw,62px);line-height:1;margin:0 0 14px;text-wrap:balance}
+.feat{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(12px,2vw,20px)}
+.feat img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.feat .tag{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#2a1a05;background:var(--gold2);padding:3px 10px;border-radius:99px;margin-bottom:10px}
+.feat h3{font-size:clamp(22px,2.6vw,32px);margin:0 0 10px}
+.feat p{color:var(--mut);margin:0 0 14px}
+.feat:hover h3{color:var(--gold2)}
+.vt{position:relative}
+.vt .dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:800;padding:1px 6px;border-radius:6px}
+.revs.tl3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.revs.tl3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.revs.tl3{grid-template-columns:minmax(0,1fr)}}
+/* lojinha */
+.loja .grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.avisos{display:grid;gap:10px;margin:0 0 8px}
+.aviso{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px;color:var(--ink);font-weight:600}
+.aviso::before{content:"ⓘ";color:var(--gold2);font-weight:800}
+.specs.s4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.thumb .loja-tag{position:absolute;left:10px;top:10px;padding:4px 10px;border-radius:8px;background:var(--gold2);color:#2a1a05;font-size:13px;font-weight:800}
+.buy .two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px}
+.buy .two .btn{width:100%}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo.jpg" alt="Logo SHC"><span><b>smart HOME cinema</b><small>Lojinha do Canal</small></span></a>
+    <nav aria-label="Seções"><a class="tl" href="index.html#projetores">Projetores</a><a href="index.html#cupons">Cupons</a><a href="index.html#comparar">Comparar</a><a href="index.html#acessorios">Acessórios</a><a class="tl" href="telas.html">Telas</a><a class="tl" href="loja.html" aria-current="page">Lojinha do Canal</a><a href="index.html#reviews">Reviews</a></nav>
+    <div class="search">
+      <a class="sub" href="https://www.youtube.com/@smartHOMEcinema10?sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se</a>
+    </div>
+  </div>
+</header>
+
+<section class="band thero">
+  <div class="wrap">
+    <h1>LOJINHA DO CANAL</h1>
+    <p class="lead">Projetores que passaram pelos testes dos vídeos e agora estão à venda, direto comigo, pelo Mercado Livre. Cada um tem o review completo no canal para você ver antes de comprar.</p>
+    <div class="avisos" id="avisos"></div>
+  </div>
+</section>
+
+<section class="band loja" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <h2>À venda agora</h2>
+    <p class="lead" id="lcount">Carregando…</p>
+    <div class="grid" id="lgrid"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="cta" style="margin-top:0"><a class="btn gold" href="index.html#projetores">Ver todos os projetores testados</a><a class="btn ghost" href="index.html#cupons">Cupons do AliExpress</a></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html"><img src="logo.jpg" alt=""><span><b>smart HOME cinema</b><small>@smartHOMEcinema10</small></span></a>
+      <p>Reviews, dicas e ideias para montar sua casa inteligente e seu cinema em casa.</p>
+    </div>
+    <div>
+      <p><b style="color:var(--ink)">Venda do próprio canal.</b> Os projetores desta página são vendidos pelo canal smart HOME cinema no Mercado Livre. A compra, o pagamento e a garantia seguem as regras do Mercado Livre.</p>
+      <p>Estoque de uma unidade por anúncio: confira a disponibilidade no anúncio antes de comprar.</p>
+      <p><a href="privacidade.html">Privacidade e links de afiliado</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function parseCSV(txt) {
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < txt.length; i++) {
+    const c = txt[i];
+    if (q) { if (c === '"') { if (txt[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n") { row.push(cell.replace(/\r$/, "")); rows.push(row); row = []; cell = ""; }
+    else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+const ytId = t => (String(t).match(/(?:youtu\.be\/|[?&]v=|shorts\/)([\w-]{11})/) || [])[1] || null;
+const sim = t => /^(s|sim|y|yes)$/i.test(String(t).trim());
+const preco = t => { const n = String(t).replace(/[^\d,]/g, "").replace(",", "."); return n ? "R$ " + Number(n).toLocaleString("pt-BR", { maximumFractionDigits: 2 }) : "—"; };
+const tr = t => t ? String(t).replace(".", ",").replace(/\s+/g, "") : null;
+
+// loja.csv vem da planilha de vendas do canal (robo/gerar-loja-csv.ps1): só as linhas visíveis
+fetch("loja.csv").then(r => r.ok ? r.text() : "").then(txt => {
+  const rows = parseCSV(txt).filter(r => r.length > 1);
+  const head = rows.shift() || [];
+  const obj = r => Object.fromEntries(head.map((h, i) => [h, (r[i] || "").trim()]));
+  const itens = rows.map(obj);
+  const avisos = itens.filter(x => x.tipo === "aviso").map(x => x.nome);
+  const prods = itens.filter(x => x.tipo === "p");
+  $("#avisos").innerHTML = avisos.map(a => `<div class="aviso">${esc(a)}</div>`).join("");
+  $("#lcount").textContent = prods.length ? (prods.length === 1 ? "1 projetor disponível." : prods.length + " projetores disponíveis.") + " Toque em “Comprar” para ir ao anúncio no Mercado Livre." : "";
+  if (!prods.length) { $("#lgrid").innerHTML = `<div class="empty">Nenhum projetor à venda no momento. Volte em breve!</div>`; return; }
+  const spec = (v, l) => `<div><b>${v ? esc(v) : "—"}</b><span>${l}</span></div>`;
+  $("#lgrid").innerHTML = prods.map(p => {
+    const rev = ytId(p.rev);
+    const chips = [p.painel, sim(p.selada) && "Ótica selada", sim(p.d3) && "3D", /laser/i.test(p.luz) && "Laser", sim(p.sistema) && "Sistema integrado"].filter(Boolean);
+    const ansi = p.ansi && /\d/.test(p.ansi) ? Number(p.ansi.replace(/\D/g, "")).toLocaleString("pt-BR") : null;
+    return `<article class="card">
+    <div class="thumb">${rev ? `<img loading="lazy" src="thumbs/${esc(rev)}.jpg" alt="" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${esc(rev)}/hqdefault.jpg'">` : `<div class="noimg">${esc(p.nome)}</div>`}<span class="loja-tag">Vendido pelo canal</span>${rev ? `<a class="play" href="https://youtu.be/${esc(rev)}" target="_blank" rel="noopener">▶ Review</a>` : ""}</div>
+    <div class="body">
+      <div><div class="brandln">${esc(p.nome.split(/\s+/)[0].toUpperCase())} · usado só nos testes</div><h3>${esc(p.nome)}</h3></div>
+      <div class="specs s4">${spec(ansi, "ANSI")}${spec(p.lag ? p.lag + " ms" : null, "input lag")}${spec(tr(p.tr), "throw ratio")}${spec(p.res ? p.res.toUpperCase().replace("P", "p") : null, "resolução")}</div>
+      ${chips.length ? `<div class="chips">${chips.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : ""}
+      <div class="buy">
+        <div class="priceln"><span class="price">${esc(preco(p.preco))}<small>frete do ML já incluído</small></span><span class="store">Mercado Livre</span></div>
+        <div class="two"><a class="btn gold" href="${esc(p.link)}" target="_blank" rel="noopener">Comprar</a>${rev ? `<a class="btn ghost" href="https://youtu.be/${esc(rev)}" target="_blank" rel="noopener">Review</a>` : ""}</div>
+      </div>
+    </div></article>`;
+  }).join("");
+}).catch(() => { $("#lcount").textContent = "Não foi possível carregar a lojinha agora. Tente de novo em instantes."; });
+}
+</script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "64be9eb001884b66a9df0b9e8a2010e9"}'></script>
+</body>
+</html>

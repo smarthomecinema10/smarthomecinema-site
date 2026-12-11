@@ -1,4 +1,4 @@
-# Baixa a planilha do Google todo dia e atualiza o site se algo mudou.
+# Baixa as planilhas do Google (projetores e Lojinha do Canal) e atualiza o site se algo mudou.
 # Também dá para rodar na hora: aba Actions > "Atualizar planilha" > Run workflow.
 name: Atualizar planilha
 
@@ -21,21 +21,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Baixar a planilha e gerar planilha.csv
+      - name: Baixar a planilha de projetores e gerar planilha.csv
         shell: pwsh
         run: ./.github/scripts/gerar-planilha-csv.ps1
 
+      - name: Baixar a planilha da Lojinha do Canal e gerar loja.csv
+        shell: pwsh
+        run: ./.github/scripts/gerar-loja-csv.ps1
+
       - name: Publicar se mudou
         run: |
-          if git diff --quiet -- planilha.csv; then
-            echo "A planilha não mudou."
+          if git diff --quiet -- planilha.csv loja.csv; then
+            echo "As planilhas não mudaram."
             exit 0
           fi
-          git diff --stat -- planilha.csv
+          git diff --stat -- planilha.csv loja.csv
           hoje=$(TZ=America/Sao_Paulo date +%d/%m/%Y)
-          sed -i -E "s#Lista atualizada em [0-9]{2}/[0-9]{2}/[0-9]{4}#Lista atualizada em ${hoje}#" index.html
+          if ! git diff --quiet -- planilha.csv; then
+            sed -i -E "s#Lista atualizada em [0-9]{2}/[0-9]{2}/[0-9]{4}#Lista atualizada em ${hoje}#" index.html
+          fi
           git config user.name "smart HOME cinema (robô)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add planilha.csv index.html
-          git commit -m "Planilha atualizada automaticamente em ${hoje}"
+          git add planilha.csv loja.csv index.html
+          git commit -m "Planilhas atualizadas automaticamente em ${hoje}"
           git push
