@@ -208,6 +208,11 @@ footer p{color:var(--mut);font-size:14px;margin:6px 0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}}
 /* no celular o menu some, mas o link para a página de telas continua */
 @media(max-width:760px){nav{display:flex}nav a:not(.tl){display:none}}
+/* o comparador fica na página comparar.html (gerada a partir desta por robo/gerar-comparar.ps1) */
+body:not([data-pagina=comparar]) #comparar{display:none}
+body[data-pagina=comparar] .banner,body[data-pagina=comparar] section:not(#comparar),body[data-pagina=comparar] #q{display:none}
+body[data-pagina=comparar] #comparar{padding-top:clamp(28px,4vw,48px)}
+nav a[aria-current]{color:var(--gold2);background:var(--card)}
 </style>
 </head>
 <body>
@@ -215,7 +220,7 @@ footer p{color:var(--mut);font-size:14px;margin:6px 0}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#inicio"><img src="logo.jpg" alt="Logo SHC"><span><b>smart HOME cinema</b><small>Projetores testados no canal</small></span></a>
-    <nav aria-label="Seções"><a href="#projetores">Projetores</a><a href="#cupons">Cupons</a><a href="#comparar">Comparar</a><a href="#acessorios">Acessórios</a><a class="tl" href="telas.html">Telas</a><a class="tl" href="loja.html">Lojinha do Canal</a><a href="#reviews">Reviews</a></nav>
+    <nav aria-label="Seções"><a href="#projetores">Projetores</a><a href="#cupons">Cupons</a><a class="tl" href="comparar.html">Comparar</a><a href="#acessorios">Acessórios</a><a class="tl" href="telas.html">Telas</a><a class="tl" href="loja.html">Lojinha do Canal</a><a href="#reviews">Reviews</a></nav>
     <div class="search">
       <input id="q" type="search" placeholder="Buscar projetor…" aria-label="Buscar projetor">
       <a class="sub" href="https://www.youtube.com/@smartHOMEcinema10?sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se</a>
