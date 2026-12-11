@@ -171,6 +171,8 @@ nav a:hover{color:var(--ink);background:var(--card)}
 .bar.win i{background:var(--gold)}
 .bar.txt b{font-weight:600;color:var(--mut)}.bar.txt.win b{color:var(--gold2);font-weight:800}
 .bar b{white-space:nowrap;font-size:15px}
+/* celular: número em cima e barra embaixo; as duas caixas de escolha uma sobre a outra */
+@media(max-width:600px){.pick{grid-template-columns:minmax(0,1fr)}.pick .vs{text-align:center;line-height:1}.bar,.bar.l{flex-direction:column-reverse;align-items:flex-start;gap:5px}.bar.l{align-items:flex-end}.bar b{font-size:14px}.bar.txt b{white-space:normal}.crow > b{font-size:14px;line-height:1.25}}
 .rank{display:grid;gap:10px}
 .rtabs{flex-wrap:wrap;overflow:visible}.rtabs .tab{min-height:36px;padding:0 12px;font-size:13px}
 .rk{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:4px 10px;align-items:center}
