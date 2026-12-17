@@ -1,4 +1,4 @@
-# Baixa as planilhas do Google (projetores e Lojinha do Canal) e atualiza o site se algo mudou.
+# Baixa as planilhas do Google (projetores e Lojinha do Canal), confere os preços do Mercado Livre e atualiza o site se algo mudou.
 # Também dá para rodar na hora: aba Actions > "Atualizar planilha" > Run workflow.
 name: Atualizar planilha
 
@@ -29,19 +29,27 @@ jobs:
         shell: pwsh
         run: ./.github/scripts/gerar-loja-csv.ps1
 
+      # se o Mercado Livre bloquear, o resto continua e fica o último preço conhecido
+      - name: Conferir os preços do Mercado Livre
+        continue-on-error: true
+        shell: pwsh
+        env:
+          TZ: America/Sao_Paulo
+        run: ./.github/scripts/atualizar-precos-ml.ps1
+
       - name: Publicar se mudou
         run: |
-          if git diff --quiet -- planilha.csv loja.csv; then
-            echo "As planilhas não mudaram."
+          if git diff --quiet -- planilha.csv loja.csv ml-precos.json; then
+            echo "Nada mudou."
             exit 0
           fi
-          git diff --stat -- planilha.csv loja.csv
+          git diff --stat -- planilha.csv loja.csv ml-precos.json
           hoje=$(TZ=America/Sao_Paulo date +%d/%m/%Y)
           if ! git diff --quiet -- planilha.csv; then
             sed -i -E "s#Lista atualizada em [0-9]{2}/[0-9]{2}/[0-9]{4}#Lista atualizada em ${hoje}#" index.html comparar.html
           fi
           git config user.name "smart HOME cinema (robô)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add planilha.csv loja.csv index.html comparar.html
-          git commit -m "Planilhas atualizadas automaticamente em ${hoje}"
+          git add planilha.csv loja.csv ml-precos.json ml index.html comparar.html
+          git commit -m "Planilhas e preços atualizados automaticamente em ${hoje}"
           git push
