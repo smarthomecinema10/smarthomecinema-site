@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21 06:52",
+  "atualizado": "2026-12-21 18:29",
   "itens": {
     "https://meli.la/33bvCUq": {
       "nome": "Bettdow AC1066 - Apps Licensiados!",
@@ -12,7 +12,7 @@
       "imagem": "ml/e9d1726d9538.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -65,6 +65,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 669.3
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 669.3
         }
       ]
     },
@@ -79,7 +83,7 @@
       "imagem": "ml/8dce7bff2551.webp",
       "tipo": "lista",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -106,7 +110,7 @@
       "imagem": "ml/69cc532480dd.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -151,6 +155,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 1199.0
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 1199.0
         }
       ]
     },
@@ -165,7 +173,7 @@
       "imagem": "ml/45b6406b43b3.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -209,6 +217,10 @@
         },
         {
           "d": "2026-12-21 06:52",
+          "p": 1277.0
+        },
+        {
+          "d": "2026-12-21 18:29",
           "p": 1277.0
         }
       ]
@@ -224,7 +236,7 @@
       "imagem": "ml/d7acc7ab26ad.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -277,6 +289,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 1399.0
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 1399.0
         }
       ]
     },
@@ -291,21 +307,21 @@
       "imagem": null,
       "tipo": "lista",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": []
     },
     "https://meli.la/2fu6eNE": {
       "nome": "Bettdow AC1061 - Completo e com GTV",
       "referencia": 1557.0,
       "titulo": "Projetor Android + Google Tv 4k Oficial Netflix Lulu Disney+",
-      "preco": 1799.0,
-      "anterior": 1556.0,
+      "preco": 1557.0,
+      "anterior": 1799.0,
       "minimo": 1556.0,
       "maximo": 1799.0,
       "imagem": "ml/7074eb3304e6.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -350,6 +366,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 1799.0
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 1557.0
         }
       ]
     },
@@ -357,14 +377,14 @@
       "nome": "Bettdow AC1073 - Excelente Custo Benefício",
       "referencia": 1138.0,
       "titulo": "Projetor Mini Bettdow AC1073 22000lm 1080P Cor Preto",
-      "preco": 1299.0,
-      "anterior": 1138,
+      "preco": 1260.0,
+      "anterior": 1299.0,
       "minimo": 1138.0,
       "maximo": 1299.0,
       "imagem": "ml/89bad59be782.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -417,6 +437,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 1299.0
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 1260.0
         }
       ]
     },
@@ -431,7 +455,7 @@
       "imagem": "ml/0d76ef0fc6f9.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -484,6 +508,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 1526.0
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 1526.0
         }
       ]
     },
@@ -498,7 +526,7 @@
       "imagem": "ml/c8dec666bdde.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -543,6 +571,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 2599.0
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 2599.0
         }
       ]
     },
@@ -557,7 +589,7 @@
       "imagem": "ml/41a667e3084a.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -602,6 +634,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 8737.0
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 8737.0
         }
       ]
     },
@@ -616,7 +652,7 @@
       "imagem": "ml/38bb0f8921c8.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-17 12:42",
@@ -657,6 +693,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 61.0
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 61.0
         }
       ]
     },
@@ -671,7 +711,7 @@
       "imagem": "ml/899360aaf30a.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-17 12:42",
@@ -711,6 +751,10 @@
         },
         {
           "d": "2026-12-21 06:52",
+          "p": 66.62
+        },
+        {
+          "d": "2026-12-21 18:29",
           "p": 66.62
         }
       ]
@@ -726,7 +770,7 @@
       "imagem": "ml/723dad214f66.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-17 12:42",
@@ -767,6 +811,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 27.5
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 27.5
         }
       ]
     },
@@ -774,14 +822,14 @@
       "nome": "Fire Stick 4K 3ª gen (2023)",
       "referencia": 350.0,
       "titulo": "Amazon Fire Tv Stick 4k Wi-fi 6 Alexa 8gb Controle Por Voz FIRE-OS",
-      "preco": 335.49,
-      "anterior": 334.49,
+      "preco": 334.49,
+      "anterior": 335.49,
       "minimo": 334.49,
       "maximo": 370.9,
       "imagem": "ml/6055fb62afbc.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -834,6 +882,10 @@
         {
           "d": "2026-12-21 06:52",
           "p": 335.49
+        },
+        {
+          "d": "2026-12-21 18:29",
+          "p": 334.49
         }
       ]
     },
@@ -848,7 +900,7 @@
       "imagem": "ml/a648a42d0a75.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -900,6 +952,10 @@
         },
         {
           "d": "2026-12-21 06:52",
+          "p": 193.99
+        },
+        {
+          "d": "2026-12-21 18:29",
           "p": 193.99
         }
       ]
@@ -915,7 +971,7 @@
       "imagem": "ml/d5b1b31eba70.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-21 06:52",
+      "verificado": "2026-12-21 18:29",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -967,6 +1023,10 @@
         },
         {
           "d": "2026-12-21 06:52",
+          "p": 26.9
+        },
+        {
+          "d": "2026-12-21 18:29",
           "p": 26.9
         }
       ]
