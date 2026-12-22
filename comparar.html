@@ -458,7 +458,7 @@ function parseSheet(rows) {
     if (/DLP|laser/i.test(full) && !p.panel) p.panel = "DLP";
     if (lag && !isUrl(lag)) {
       const l = lag.match(/(\d+)\s*ms/); if (l) p.lag = +l[1];
-      const t = lag.match(/(\d[.,]\d+)\s*:\s*1/); if (t) p.tr = t[1].replace(".", ",") + ":1";
+      p.tr = menorThrow(lag);
     }
     p.gtv = /\bGTV\b|google tv|\bATV\b/i.test(full + " " + pan);
     p.extra = [/bateria/i.test(full) && "Bateria", /3D/.test(full) && "3D", /laser/i.test(full) && "Laser", /4K/i.test(full) && "4K"].filter(Boolean);
@@ -562,6 +562,12 @@ function renderTabs() {
 // tipo de painel no comparador: DLP ganha do LCD selado, que ganha do LCD (3LCD empata com o DLP)
 const painel = p => p.panel === "DLP" || p.panel === "3LCD" ? p.panel : p.panel === "LCD" ? (p.selado ? "LCD Selado" : "LCD") : null;
 const PAINEL_NOTA = { "DLP": 3, "3LCD": 3, "LCD Selado": 2, "LCD": 1 };
+// projetor com zoom (ex.: "1,0-1,3:1") fica com o menor valor, que dá a maior imagem na mesma distância
+function menorThrow(txt) {
+  const t = String(txt || "").match(/(\d[.,]\d+)(?:\s*[-–]\s*(\d[.,]\d+))?\s*:\s*1/); if (!t) return null;
+  const v = [t[1], t[2]].filter(Boolean).map(x => x.replace(".", ","));
+  return v.sort((a, b) => parseFloat(a.replace(",", ".")) - parseFloat(b.replace(",", ".")))[0] + ":1";
+}
 const trNum = p => p.tr ? parseFloat(p.tr.replace(",", ".")) : null;
 
 function renderCompare() {
@@ -666,7 +672,7 @@ function addSpecs(d, txt) {
     const s = p.rev && sp[p.rev]; if (!s) return;
     if (p.ansi == null && s.ansi) { p.ansi = s.ansi; p.unit = "ANSI"; }
     if (p.lag == null && s.lag) p.lag = s.lag;
-    if (!p.tr && s.tr) p.tr = s.tr;
+    if (!p.tr && s.tr) p.tr = menorThrow(s.tr);
   });
 }
 
