@@ -1,6 +1,7 @@
 # Medições tiradas dos reviews do canal (transcrição de cada vídeo), conferidas em 09/12/2026.
 # Formato: id do vídeo|brilho medido (ANSI)|input lag (ms)|throw ratio
 # Vale só quando a planilha não tem o dado; o que estiver na planilha tem prioridade.
+tTsaTwxpvZU|1756|12|1,14:1
 La3nwOoedvY|982|36|
 XogrmjrHpzA|1790|19|1,0–1,3:1
 3DCBIdhV62A|164|167|1,36:1
