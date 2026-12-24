@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23 18:28",
+  "atualizado": "2026-12-24 06:46",
   "itens": {
     "https://meli.la/33bvCUq": {
       "nome": "Bettdow AC1066 - Apps Licensiados!",
@@ -12,7 +12,7 @@
       "imagem": "ml/e9d1726d9538.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -85,6 +85,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 690.0
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 690.0
         }
       ]
     },
@@ -99,7 +103,7 @@
       "imagem": "ml/8dce7bff2551.webp",
       "tipo": "lista",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -126,7 +130,7 @@
       "imagem": "ml/69cc532480dd.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -191,6 +195,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 1163.0
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 1163.0
         }
       ]
     },
@@ -205,7 +213,7 @@
       "imagem": "ml/45b6406b43b3.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -269,6 +277,10 @@
         },
         {
           "d": "2026-12-23 18:28",
+          "p": 1277.0
+        },
+        {
+          "d": "2026-12-24 06:46",
           "p": 1277.0
         }
       ]
@@ -284,7 +296,7 @@
       "imagem": "ml/d7acc7ab26ad.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -357,6 +369,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 1399.0
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 1399.0
         }
       ]
     },
@@ -371,7 +387,7 @@
       "imagem": null,
       "tipo": "lista",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": []
     },
     "https://meli.la/2fu6eNE": {
@@ -385,7 +401,7 @@
       "imagem": "ml/7074eb3304e6.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -450,6 +466,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 1557.0
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 1557.0
         }
       ]
     },
@@ -464,7 +484,7 @@
       "imagem": "ml/89bad59be782.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -537,6 +557,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 1260.0
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 1260.0
         }
       ]
     },
@@ -544,14 +568,14 @@
       "nome": "Bettdow AC1071 - Selado, Potente e Gamer!!!",
       "referencia": 1529.0,
       "titulo": "Projetor Bettdow AC1071 1080p 1000ANSI Lumens Wi-Fi Bluetooth LCD 30000lm Preto",
-      "preco": 1367.0,
-      "anterior": 1526.0,
+      "preco": 1659.0,
+      "anterior": 1367.0,
       "minimo": 1367.0,
       "maximo": 1699.0,
       "imagem": "ml/0d76ef0fc6f9.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -624,6 +648,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 1367.0
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 1659.0
         }
       ]
     },
@@ -638,7 +666,7 @@
       "imagem": "ml/c8dec666bdde.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -702,6 +730,10 @@
         },
         {
           "d": "2026-12-23 18:28",
+          "p": 2599.0
+        },
+        {
+          "d": "2026-12-24 06:46",
           "p": 2599.0
         }
       ]
@@ -710,14 +742,14 @@
       "nome": "Vidda M2 Pro (Hisense)",
       "referencia": 9899.0,
       "titulo": "Hisense Projetor Laser RGB 4K M2 Pro 200\" polegadas, 1300 Lumens, Zoom Óptico, DTS virtual: X",
-      "preco": 8803.0,
-      "anterior": 8737.0,
+      "preco": 8672.0,
+      "anterior": 8803.0,
       "minimo": 8672.0,
       "maximo": 9899.0,
       "imagem": "ml/41a667e3084a.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 23:29",
@@ -782,6 +814,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 8803.0
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 8672.0
         }
       ]
     },
@@ -796,7 +832,7 @@
       "imagem": "ml/38bb0f8921c8.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-17 12:42",
@@ -857,6 +893,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 61.0
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 61.0
         }
       ]
     },
@@ -871,7 +911,7 @@
       "imagem": "ml/899360aaf30a.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-17 12:42",
@@ -931,6 +971,10 @@
         },
         {
           "d": "2026-12-23 18:28",
+          "p": 66.62
+        },
+        {
+          "d": "2026-12-24 06:46",
           "p": 66.62
         }
       ]
@@ -946,7 +990,7 @@
       "imagem": "ml/723dad214f66.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-17 12:42",
@@ -1007,6 +1051,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 27.5
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 27.5
         }
       ]
     },
@@ -1014,14 +1062,14 @@
       "nome": "Fire Stick 4K 3ª gen (2023)",
       "referencia": 350.0,
       "titulo": "Amazon Fire Tv Stick 4k Wi-fi 6 Alexa 8gb Controle Por Voz FIRE-OS",
-      "preco": 335.49,
-      "anterior": 380.0,
+      "preco": 374.99,
+      "anterior": 335.49,
       "minimo": 334.49,
       "maximo": 380.0,
       "imagem": "ml/6055fb62afbc.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -1094,6 +1142,10 @@
         {
           "d": "2026-12-23 18:28",
           "p": 335.49
+        },
+        {
+          "d": "2026-12-24 06:46",
+          "p": 374.99
         }
       ]
     },
@@ -1108,7 +1160,7 @@
       "imagem": "ml/a648a42d0a75.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -1180,6 +1232,10 @@
         },
         {
           "d": "2026-12-23 18:28",
+          "p": 193.99
+        },
+        {
+          "d": "2026-12-24 06:46",
           "p": 193.99
         }
       ]
@@ -1195,7 +1251,7 @@
       "imagem": "ml/d5b1b31eba70.webp",
       "tipo": "produto",
       "ok": true,
-      "verificado": "2026-12-23 18:28",
+      "verificado": "2026-12-24 06:46",
       "historico": [
         {
           "d": "2026-12-09 13:05",
@@ -1267,6 +1323,10 @@
         },
         {
           "d": "2026-12-23 18:28",
+          "p": 26.9
+        },
+        {
+          "d": "2026-12-24 06:46",
           "p": 26.9
         }
       ]
