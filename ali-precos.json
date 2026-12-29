@@ -2,6 +2,12 @@
     "atualizado":  "2026-12-09 23:31",
     "fonte":  "pagina do produto no AliExpress (preco sem cupom, variacao padrao)",
     "itens":  {
+                  "https://tidd.ly/4jxQbZm":  {
+                                                  "id":  "1005009639784657",
+                                                  "preco":  2918.57,
+                                                  "verificado":  "2026-12-29 18:20",
+                                                  "status":  "ok"
+                                              },
                   "https://tidd.ly/3RexjiM":  {
                                                   "id":  "1005008465946747",
                                                   "preco":  1150.69,
@@ -16,8 +22,8 @@
                                               },
                   "https://tidd.ly/46lslsy":  {
                                                   "id":  "1005009557300041",
-                                                  "preco":  1170.42,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1766.5,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3VVHkms":  {
@@ -28,26 +34,26 @@
                                               },
                   "https://tidd.ly/4sp2hFL":  {
                                                   "id":  "1005008250666901",
-                                                  "preco":  597.47,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  809.55,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4BgJnoS":  {
                                                   "id":  "1005009930546681",
-                                                  "preco":  1707.99,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1706.61,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4AdsWJ0":  {
                                                   "id":  "1005008532922820",
-                                                  "preco":  2119.68,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2218.99,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4fru5VN":  {
                                                   "id":  "1005007863034472",
-                                                  "preco":  661.47,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  663.83,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3z7tgiD":  {
@@ -70,32 +76,32 @@
                                               },
                   "https://tidd.ly/42sw9Hs":  {
                                                   "id":  "1005007335595971",
-                                                  "preco":  573.78,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  630.5,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4CSi0CY":  {
                                                   "id":  "1005012000148771",
-                                                  "preco":  840.99,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  920.99,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4ABxFFv":  {
                                                   "id":  "1005011650699915",
-                                                  "preco":  1834.91,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1827.99,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4izXhLb":  {
                                                   "id":  "1005005087069390",
-                                                  "preco":  2607.9,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2829.95,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/48Lg4hS":  {
                                                   "id":  "1005013109050814",
-                                                  "preco":  16310,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  19352.93,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4gOABVu":  {
@@ -106,26 +112,26 @@
                                               },
                   "https://tidd.ly/4ALVcDB":  {
                                                   "id":  "1005005633498224",
-                                                  "preco":  1485.99,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1480.64,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/49aCdXe":  {
                                                   "id":  "1005012743575536",
-                                                  "preco":  2626.75,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2901.56,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4ergCgd":  {
                                                   "id":  "1005013402064601",
-                                                  "preco":  8597.6,
-                                                  "verificado":  "2026-12-09 23:31",
-                                                  "status":  "ok"
+                                                  "preco":  null,
+                                                  "verificado":  "2026-12-29 18:20",
+                                                  "status":  "removido"
                                               },
                   "https://tidd.ly/45DV1f4":  {
                                                   "id":  "1005007273199118",
-                                                  "preco":  1053.06,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1947.99,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4l3IEPQ":  {
@@ -136,50 +142,50 @@
                                               },
                   "https://tidd.ly/4qxDgaU":  {
                                                   "id":  "1005004068868098",
-                                                  "preco":  2163.92,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  3355.39,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4k6KG3K":  {
                                                   "id":  "1005007097734621",
-                                                  "preco":  1326.99,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1352.49,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4pItYIp":  {
                                                   "id":  "1005008164054254",
-                                                  "preco":  625.95,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  719.99,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4fUnxiE":  {
                                                   "id":  "1005012566152207",
-                                                  "preco":  2689.99,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2791.99,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4AAnWyV":  {
                                                   "id":  "1005012776066446",
-                                                  "preco":  1621.15,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1771.97,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4tdxdbH":  {
                                                   "id":  "1005010609543604",
-                                                  "preco":  2769.93,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2911.81,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4nskr6j":  {
                                                   "id":  "1005009249040089",
-                                                  "preco":  1436.69,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1972.38,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4p20lSv":  {
                                                   "id":  "1005006573827345",
-                                                  "preco":  1524.37,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1523.51,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3Xw9uto":  {
@@ -202,14 +208,14 @@
                                               },
                   "https://tidd.ly/48cgwFG":  {
                                                   "id":  "1005011660470892",
-                                                  "preco":  1872.9,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1866.03,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/41jdUmq":  {
                                                   "id":  "1005007693778567",
-                                                  "preco":  1842.12,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1814.48,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3Szlbdt":  {
@@ -220,8 +226,8 @@
                                               },
                   "https://tidd.ly/4k5CKzN":  {
                                                   "id":  "1005012754253372",
-                                                  "preco":  201.52,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  207.63,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3LHJoKM":  {
@@ -232,8 +238,8 @@
                                               },
                   "https://tidd.ly/47yU21v":  {
                                                   "id":  "1005001797860104",
-                                                  "preco":  1662.45,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2859.66,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3xW4im8":  {
@@ -256,8 +262,8 @@
                                               },
                   "https://tidd.ly/4BRVtWE":  {
                                                   "id":  "1005012583584494",
-                                                  "preco":  775.85,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  855.57,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3WcBsXY":  {
@@ -268,20 +274,20 @@
                                               },
                   "https://tidd.ly/4jrTmSe":  {
                                                   "id":  "1005012968015457",
-                                                  "preco":  832.03,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  786.1,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/45V1aVC":  {
                                                   "id":  "1005007702801222",
-                                                  "preco":  6004.7,
-                                                  "verificado":  "2026-12-09 23:31",
-                                                  "status":  "ok"
+                                                  "preco":  null,
+                                                  "verificado":  "2026-12-29 18:20",
+                                                  "status":  "indisponivel"
                                               },
                   "https://tidd.ly/4BKrQpt":  {
                                                   "id":  "1005012152212336",
-                                                  "preco":  2198.11,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  3066.07,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4hAYnW3":  {
@@ -298,20 +304,20 @@
                                               },
                   "https://tidd.ly/4d5sHUG":  {
                                                   "id":  "1005007353455250",
-                                                  "preco":  1405.68,
-                                                  "verificado":  "2026-12-09 23:31",
-                                                  "status":  "ok"
+                                                  "preco":  null,
+                                                  "verificado":  "2026-12-29 18:20",
+                                                  "status":  "indisponivel"
                                               },
                   "https://tidd.ly/4bixhQE":  {
                                                   "id":  "1005007943489903",
-                                                  "preco":  2915.46,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  3086.9,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/45M1RRn":  {
                                                   "id":  "1005006284936577",
-                                                  "preco":  4014.53,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  5021.41,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3Z2FvYs":  {
@@ -358,8 +364,8 @@
                                               },
                   "https://tidd.ly/4cUe0UN":  {
                                                   "id":  "1005006425341949",
-                                                  "preco":  4403.8,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  4957.5,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3HDYGBO":  {
@@ -376,8 +382,8 @@
                                               },
                   "https://tidd.ly/4tLGjyB":  {
                                                   "id":  "1005012249183267",
-                                                  "preco":  2353.24,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2330.9,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4677ZnL":  {
@@ -388,14 +394,14 @@
                                               },
                   "https://tidd.ly/4jNDNTY":  {
                                                   "id":  "1005012328155502",
-                                                  "preco":  2401.44,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2392.87,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4AaYLlu":  {
                                                   "id":  "1005008051171743",
-                                                  "preco":  1047.98,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1052.63,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/40CujRx":  {
@@ -406,8 +412,8 @@
                                               },
                   "https://tidd.ly/4zabJzq":  {
                                                   "id":  "1005008567712760",
-                                                  "preco":  11349.82,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  11156.44,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3JiGNZL":  {
@@ -436,8 +442,8 @@
                                               },
                   "https://tidd.ly/4gqHs95":  {
                                                   "id":  "1005010712366951",
-                                                  "preco":  1899.41,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2498.77,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4fMXjgr":  {
@@ -448,8 +454,8 @@
                                               },
                   "https://tidd.ly/4tOfxWh":  {
                                                   "id":  "1005009912636051",
-                                                  "preco":  1696.9,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1842.84,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/42z4t3E":  {
@@ -460,8 +466,8 @@
                                               },
                   "https://tidd.ly/4wtq5JU":  {
                                                   "id":  "1005008294621799",
-                                                  "preco":  1566.99,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  2135.49,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4oXdQSJ":  {
@@ -502,8 +508,8 @@
                                               },
                   "https://tidd.ly/4BiSSDW":  {
                                                   "id":  "1005009981174032",
-                                                  "preco":  5228.59,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  5214.63,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3TDKMSe":  {
@@ -520,8 +526,8 @@
                                               },
                   "https://tidd.ly/4k6HyF6":  {
                                                   "id":  "1005007392187139",
-                                                  "preco":  1632.95,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1807.76,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/41LsT8c":  {
@@ -532,8 +538,8 @@
                                               },
                   "https://tidd.ly/42y4XXL":  {
                                                   "id":  "1005005871889359",
-                                                  "preco":  130.59,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  130.99,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/4cqYoYo":  {
@@ -562,8 +568,8 @@
                                               },
                   "https://tidd.ly/49Z8GRv":  {
                                                   "id":  "1005010524730545",
-                                                  "preco":  1937.43,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  1889.28,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3GLgnPq":  {
@@ -604,8 +610,8 @@
                                               },
                   "https://tidd.ly/4hdKxJe":  {
                                                   "id":  "1005008164054254",
-                                                  "preco":  625.95,
-                                                  "verificado":  "2026-12-09 23:31",
+                                                  "preco":  719.99,
+                                                  "verificado":  "2026-12-29 18:20",
                                                   "status":  "ok"
                                               },
                   "https://tidd.ly/3MgJE7m":  {
